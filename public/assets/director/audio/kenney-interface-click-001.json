@@ -1,0 +1,56 @@
+{
+  "id": "kenney-interface-click-001",
+  "title": "Click 001",
+  "kind": "sfx",
+  "category": "ui-feedback",
+  "tags": [
+    "click",
+    "diagram",
+    "interface",
+    "反馈",
+    "提示音"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-interface",
+  "source_url": "https://kenney.nl/assets/interface-sounds",
+  "path": "audio/kenney-interface/click_001.ogg",
+  "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+  "original_sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+  "original_filename": "click_001.ogg",
+  "canonical_pcm_sha256": "9c119f4d2e83594ece5ca69f938080908836b09569f97d4b17ef97d98ba06285",
+  "duration": 0.100023,
+  "sample_rate": 44100,
+  "channels": 1,
+  "bytes": 4876,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-interface/original-license-1.txt",
+      "evidence/kenney-interface/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": -1.43,
+    "rms_dbfs": -26.4,
+    "near_full_scale_samples": 0
+  },
+  "roles": [
+    "diagram-feedback"
+  ],
+  "style_hints": [
+    "B1",
+    "B3",
+    "B7",
+    "B9"
+  ]
+}

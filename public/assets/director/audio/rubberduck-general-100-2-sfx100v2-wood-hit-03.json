@@ -1,0 +1,45 @@
+{
+  "id": "rubberduck-general-100-2-sfx100v2-wood-hit-03",
+  "title": "sfx100v2 wood hit 03",
+  "kind": "sfx",
+  "category": "wood-foley",
+  "tags": [
+    "wood-foley",
+    "one-shot"
+  ],
+  "author": "rubberduck",
+  "source_id": "rubberduck-general-100-2",
+  "source_url": "https://opengameart.org/content/100-cc0-sfx-2",
+  "original_filename": "sfx100v2_wood_hit_03.ogg",
+  "original_sha256": "268dddd7bee1961ef6ea0ab41972be6eaa45c2449aca6e53dab57ecd04c7de2a",
+  "sha256": "268dddd7bee1961ef6ea0ab41972be6eaa45c2449aca6e53dab57ecd04c7de2a",
+  "canonical_pcm_sha256": "85fccac59f0605774aaf346075417eb8e829a0be433f28ede043c862b3dae8c5",
+  "duration": 0.469271,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 8113,
+  "path": "audio/rubberduck-general-100-2/sfx100v2_wood_hit_03.ogg",
+  "roles": [],
+  "loopable_from_source": false,
+  "source_role": "one-shot",
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass"
+  },
+  "review_note": "Source-description and source-filename category only; no invented detailed action labels. Level and timing must be auditioned in the destination shot.",
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/rubberduck-general-100-2/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "100 CC0 SFX #2 - rubberduck (https://opengameart.org/content/100-cc0-sfx-2), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "style_hints": []
+}

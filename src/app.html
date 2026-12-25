@@ -1,0 +1,18 @@
+<main class="simple-studio">
+ <header class="simple-header"><a class="simple-brand" href="/" aria-label="After Hours">a<span>h</span><i>.</i></a><span>AFTER HOURS <b>/</b> STICKMAN STORIES</span><small>LOCAL STUDIO</small></header>
+ <section class="generator-layout"><div class="generator-copy"><p class="simple-eyebrow">SMALL FIGURES. BIG STORIES.</p><h1>A new story.<br>Every <em>single click.</em></h1><p class="simple-description">Quiet struggles. Small victories.<br>A different stickman story, made for you.</p>
+  <label class="example-option"><input type="checkbox" [checked]="twoExamples" (change)="twoExamples=$any($event.target).checked" [disabled]="busy" aria-label="2 examples in one video"><span>2 examples in one video<small>Unchecked: one continuous example.</small></span></label>
+  <button class="generate-video" (click)="generateVideo()" [disabled]="busy||!ready"><span [class.simple-spinner]="busy">{{busy?'':'✦'}}</span>Generate video<span class="button-tail">{{busy?'IN PROGRESS':'60 FPS / LIVE'}}</span></button>
+  <div class="generation-status" role="status" aria-live="polite"><span [class.pulsing]="busy"></span>{{status}}</div>
+  @if(busy){<div class="automatic-progress" role="progressbar" [attr.aria-valuenow]="progress" aria-valuemin="0" aria-valuemax="100" aria-label="Video generation progress"><div [style.width.%]="progress"></div></div><p class="keep-open">Keep this tab visible while your video records.</p>}
+  @if(error){<p class="simple-error" role="alert">{{error}}</p>@if(recoveryUrl){<a class="result-download" [href]="recoveryUrl" download="recording.webm">Save original recording ↓</a>}}
+  @if(activeExport?.url&&!busy){<div class="ready-result"><p>{{activeExport?.title}}</p><a class="result-download" [href]="activeExport?.url" download>Download video <span>MP4 ↓</span></a>@if(activeExport?.warning){<small>{{activeExport?.warning}}</small>}</div>}
+  <div class="simple-details"><span>NEW GEMINI STORY</span><i>·</i><span>YOUR REFERENCE MUSIC</span><i>·</i><span>REAL-TIME RECORDING</span></div>
+ </div><div class="generator-preview"><div class="preview-label"><span>{{busy?'YOUR NEXT STORY':'THE SCREEN IS YOURS'}}</span><span>9:16</span></div><div class="simple-screen"><canvas #stage [hidden]="phase!=='recording'" aria-label="Live generated stickman video"></canvas>
+  @if(activeExport?.url&&!busy){<video [src]="activeExport?.url" [poster]="activeExport?.poster||''" controls playsinline preload="auto" aria-label="Your generated video"></video>}
+  @if(!story&&!activeExport){<div class="empty-screen"><div class="preview-stick"><i></i><span></span><b></b><em></em></div><p>GOOD THINGS<br>START SMALL.</p><span>YOUR NEXT STORY STARTS HERE</span></div>}
+  @if(phase==='writing'||phase==='setting'||phase==='encoding'){<div class="automatic-overlay"><span class="simple-spinner"></span><p>{{phase==='writing'?'A new idea is taking shape.':phase==='encoding'?'Finishing your video.':'Setting the scene.'}}</p></div>}
+  @if(phase==='recording'){<div class="record-live"><i></i> REC {{time|number:'1.0-0'}} / {{story?.duration}}s</div>}
+ </div><p class="preview-caption">{{story?.title||activeExport?.title||'Different choices. New possibilities.'}}</p></div></section>
+ <footer class="simple-footer"><span>MADE FOR THE QUIET HOURS.</span><span>3D assets by <a href="https://polyhaven.com/" target="_blank" rel="noreferrer">Poly Haven</a></span></footer>
+</main>

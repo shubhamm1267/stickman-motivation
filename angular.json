@@ -1,0 +1,7 @@
+{
+ "$schema":"./node_modules/@angular/cli/lib/config/schema.json", "version":1,
+ "projects":{"studio":{"projectType":"application","root":"","sourceRoot":"src","architect":{
+ "build":{"builder":"@angular/build:application","options":{"browser":"src/main.ts","index":"src/index.html","tsConfig":"tsconfig.app.json","styles":["src/font.css","src/simple.css"],"assets":[{"glob":"**/*","input":"public"}],"outputPath":"dist/studio","allowedCommonJsDependencies":["react","react-dom","react/jsx-runtime"]},"configurations":{"production":{"outputHashing":"all","budgets":[{"type":"initial","maximumWarning":"4mb","maximumError":"6mb"}]},"development":{"optimization":false,"sourceMap":true}},"defaultConfiguration":"production"},
+ "serve":{"builder":"@angular/build:dev-server","configurations":{"development":{"buildTarget":"studio:build:development"}},"defaultConfiguration":"development"}
+ }}}
+}

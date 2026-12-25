@@ -1,0 +1,48 @@
+{
+  "id": "kenney-rpg-chop",
+  "title": "Chop",
+  "kind": "sfx",
+  "category": "blade-action",
+  "tags": [
+    "action",
+    "blade",
+    "刀",
+    "切割"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-rpg",
+  "source_url": "https://kenney.nl/assets/rpg-audio",
+  "path": "audio/kenney-rpg/chop.ogg",
+  "sha256": "d00c2b3c9fff07e376145c8c8c45c90e5084ec192f6ce0387db233f7b86f1486",
+  "original_sha256": "d00c2b3c9fff07e376145c8c8c45c90e5084ec192f6ce0387db233f7b86f1486",
+  "original_filename": "chop.ogg",
+  "canonical_pcm_sha256": "ee1bd513e2af1a433f7a2a3a6c5fbececc4f8e0a4417a0407df966e8086f3ca8",
+  "duration": 0.24025,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 9370,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-rpg/original-license-1.txt",
+      "evidence/kenney-rpg/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "RPG Audio — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": 2.84,
+    "rms_dbfs": -16.21,
+    "near_full_scale_samples": 55
+  },
+  "roles": [],
+  "style_hints": []
+}

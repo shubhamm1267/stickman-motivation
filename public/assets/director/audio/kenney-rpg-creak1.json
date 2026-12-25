@@ -1,0 +1,58 @@
+{
+  "id": "kenney-rpg-creak1",
+  "title": "Creak1",
+  "kind": "sfx",
+  "category": "door-wood",
+  "tags": [
+    "creak",
+    "door",
+    "木头",
+    "门"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-rpg",
+  "source_url": "https://kenney.nl/assets/rpg-audio",
+  "path": "audio/kenney-rpg/creak1.ogg",
+  "sha256": "8a346186fd297254248cab8e8117060a52a5cf2a84f603153a762108550ea95e",
+  "original_sha256": "8a346186fd297254248cab8e8117060a52a5cf2a84f603153a762108550ea95e",
+  "original_filename": "creak1.ogg",
+  "canonical_pcm_sha256": "d09957f920c1fb4a1b8a6026196dc49ffeaccf29e06c2bb69b249bdeb7290a01",
+  "duration": 0.661042,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 15761,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-rpg/original-license-1.txt",
+      "evidence/kenney-rpg/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "RPG Audio — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": -6.11,
+    "rms_dbfs": -23.72,
+    "near_full_scale_samples": 0
+  },
+  "roles": [
+    "door-contact"
+  ],
+  "style_hints": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B8"
+  ]
+}

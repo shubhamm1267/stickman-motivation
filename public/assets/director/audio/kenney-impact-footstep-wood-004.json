@@ -1,0 +1,58 @@
+{
+  "id": "kenney-impact-footstep-wood-004",
+  "title": "Footstep Wood 004",
+  "kind": "sfx",
+  "category": "footstep",
+  "tags": [
+    "contact",
+    "walk",
+    "wood",
+    "脚步"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-impact",
+  "source_url": "https://kenney.nl/assets/impact-sounds",
+  "path": "audio/kenney-impact/footstep_wood_004.ogg",
+  "sha256": "b33e0854e2b3f6b6492e25c25ef8f90447a332f7c6bb25dd02edced9581d3441",
+  "original_sha256": "b33e0854e2b3f6b6492e25c25ef8f90447a332f7c6bb25dd02edced9581d3441",
+  "original_filename": "footstep_wood_004.ogg",
+  "canonical_pcm_sha256": "0e0d2392e73f74410558acc5ae453b24ea2f4b42895d5c1eabfa2198623f45c4",
+  "duration": 0.247914,
+  "sample_rate": 44100,
+  "channels": 2,
+  "bytes": 5799,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-impact/original-license-1.txt",
+      "evidence/kenney-impact/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Impact Sounds — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": 2.05,
+    "rms_dbfs": -16.51,
+    "near_full_scale_samples": 105
+  },
+  "roles": [
+    "walk"
+  ],
+  "style_hints": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B8"
+  ]
+}

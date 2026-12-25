@@ -1,0 +1,56 @@
+{
+  "id": "kenney-interface-confirmation-003",
+  "title": "Confirmation 003",
+  "kind": "sfx",
+  "category": "ui-feedback",
+  "tags": [
+    "confirmation",
+    "diagram",
+    "interface",
+    "反馈",
+    "提示音"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-interface",
+  "source_url": "https://kenney.nl/assets/interface-sounds",
+  "path": "audio/kenney-interface/confirmation_003.ogg",
+  "sha256": "3091bf0be0497f825769ee0733ca7bdc3bcd59bd6c6e8f2ba8f93d580ff38022",
+  "original_sha256": "3091bf0be0497f825769ee0733ca7bdc3bcd59bd6c6e8f2ba8f93d580ff38022",
+  "original_filename": "confirmation_003.ogg",
+  "canonical_pcm_sha256": "fc7990b203ee8c4a0acc659377aef6df65bd93b8aab82b2dd20e5f0c6a817fbf",
+  "duration": 0.322018,
+  "sample_rate": 44100,
+  "channels": 1,
+  "bytes": 9535,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-interface/original-license-1.txt",
+      "evidence/kenney-interface/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": -1.03,
+    "rms_dbfs": -15.22,
+    "near_full_scale_samples": 0
+  },
+  "roles": [
+    "diagram-feedback"
+  ],
+  "style_hints": [
+    "B1",
+    "B3",
+    "B7",
+    "B9"
+  ]
+}

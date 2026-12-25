@@ -1,0 +1,786 @@
+{
+  "discipline": {
+    "group": "steady",
+    "restPeriod": 9,
+    "restDuration": 1.2,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "consistency": {
+    "group": "steady",
+    "restPeriod": 9,
+    "restDuration": 1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "focus": {
+    "group": "steady",
+    "restPeriod": 13,
+    "restDuration": 0.7,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "patience": {
+    "group": "steady",
+    "restPeriod": 11,
+    "restDuration": 1.6,
+    "pace": 0.9,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "resilience": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "determination": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "perseverance": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "commitment": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "dedication": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "diligence": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "persistence": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "endurance": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "reliability": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "responsibility": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "accountability": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "integrity": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "loyalty": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "humility": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "gratitude": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "generosity": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "kindness": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "compassion": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "empathy": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "forgiveness": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "acceptance": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "selfrespect": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "selfcontrol": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "balance": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "mindfulness": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "composure": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "calmness": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "trust": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "optimism": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "hope": {
+    "group": "steady",
+    "restPeriod": 10,
+    "restDuration": 1.1,
+    "pace": 1,
+    "fatigue": 0,
+    "color": "#dfb778"
+  },
+  "overthinking": {
+    "group": "reflective",
+    "restPeriod": 5,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "caution": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "perfectionism": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "indecision": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "hesitation": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "worry": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "insecurity": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "fear": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "anxiety": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "doubt": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "pessimism": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "regret": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "guilt": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "shame": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "loneliness": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "envy": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "jealousy": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "comparison": {
+    "group": "reflective",
+    "restPeriod": 7,
+    "restDuration": 1.8,
+    "pace": 0.82,
+    "fatigue": 0.08,
+    "color": "#9cb4cd"
+  },
+  "curiosity": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "adaptability": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "creativity": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "resourcefulness": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "ingenuity": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "flexibility": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "openmindedness": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "awareness": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "wisdom": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "learning": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "initiative": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "cooperation": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "teamwork": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "friendship": {
+    "group": "exploratory",
+    "restPeriod": 11,
+    "restDuration": 0.8,
+    "pace": 1,
+    "fatigue": 0.03,
+    "color": "#9ed5c5"
+  },
+  "motivation": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "courage": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "confidence": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "ambition": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "enthusiasm": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "passion": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "excitement": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "assertiveness": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "bravery": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "boldness": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "competitiveness": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "leadership": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "independence": {
+    "group": "energetic",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.08,
+    "fatigue": 0.12,
+    "color": "#e8e5dc"
+  },
+  "obsession": {
+    "group": "reactive",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1,
+    "fatigue": 0.3,
+    "color": "#ee7383"
+  },
+  "anger": {
+    "group": "reactive",
+    "restPeriod": 0,
+    "restDuration": 0,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "impulsiveness": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "impatience": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "frustration": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "arrogance": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "stubbornness": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "pride": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "greed": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "resentment": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "recklessness": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "distraction": {
+    "group": "reactive",
+    "restPeriod": 4,
+    "restDuration": 1.1,
+    "pace": 0.85,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "procrastination": {
+    "group": "reactive",
+    "restPeriod": 5,
+    "restDuration": 2.2,
+    "pace": 0.7,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "laziness": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "apathy": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "complacency": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "entitlement": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "dishonesty": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  },
+  "selfishness": {
+    "group": "reactive",
+    "restPeriod": 6,
+    "restDuration": 0.5,
+    "pace": 1.14,
+    "fatigue": 0.28,
+    "color": "#ee7383"
+  }
+}

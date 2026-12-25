@@ -1,0 +1,10 @@
+import {readFile,writeFile,mkdir,readdir,copyFile} from 'node:fs/promises';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const source=path.resolve('tools/.vendor/animations'),target=path.resolve('public/assets/motions');await mkdir(target,{recursive:true});
+const joints=['pelvis','neck_01','Head','upperarm_l','lowerarm_l','hand_l','upperarm_r','lowerarm_r','hand_r','thigh_l','calf_l','foot_l','thigh_r','calf_r','foot_r'];
+const clips={};
+for(const name of (await readdir(path.join(source,'GLB'))).filter(n=>n.endsWith('.glb'))){const bytes=await readFile(path.join(source,'GLB',name));const gltf=await new GLTFLoader().parseAsync(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength),'');const clip=gltf.animations[0];const mixer=new T.AnimationMixer(gltf.scene);mixer.clipAction(clip).play();const bones=joints.map(n=>gltf.scene.getObjectByName(n));if(bones.some(n=>!n))throw Error('Missing joints '+name);const count=Math.max(2,Math.ceil(clip.duration*60)),frames=[];for(let i=0;i<count;i++){mixer.setTime(i/count*clip.duration);gltf.scene.updateMatrixWorld(true);frames.push(bones.map(b=>b.getWorldPosition(new T.Vector3()).toArray().map(v=>Math.round(v*10000)/10000)));}clips[name.replace('.glb','')]={duration:clip.duration,frames,sourceFile:name,sha256:createHash('sha256').update(bytes).digest('hex')};mixer.uncacheRoot(gltf.scene);}
+await copyFile(path.join(source,'KinemIQ_Mannequin.glb'),path.join(target,'KinemIQ_Mannequin.glb'));await copyFile(path.join(source,'README.txt'),path.join(target,'LICENSE-README.txt'));await writeFile(path.join(target,'library.json'),JSON.stringify({license:'CC0-1.0',source:'https://github.com/Kinemiq/free-game-animations',authors:['Quaternius','KinemIQ'],sampleRate:60,joints,clips}));console.log(JSON.stringify({clips:Object.keys(clips).length,bytes:(await readFile(path.join(target,'library.json'))).length,example:clips.Walk_forwards.frames[0]}));

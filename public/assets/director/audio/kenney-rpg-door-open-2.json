@@ -1,0 +1,58 @@
+{
+  "id": "kenney-rpg-door-open-2",
+  "title": "Door Open 2",
+  "kind": "sfx",
+  "category": "door-wood",
+  "tags": [
+    "creak",
+    "door",
+    "木头",
+    "门"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-rpg",
+  "source_url": "https://kenney.nl/assets/rpg-audio",
+  "path": "audio/kenney-rpg/doorOpen_2.ogg",
+  "sha256": "68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9",
+  "original_sha256": "68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9",
+  "original_filename": "doorOpen_2.ogg",
+  "canonical_pcm_sha256": "596a4f61146fe35bc042b3e6140d2afb3b9c57a87512d3a5706fe4d0401db164",
+  "duration": 1.413313,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 30280,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-rpg/original-license-1.txt",
+      "evidence/kenney-rpg/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "RPG Audio — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": 3.09,
+    "rms_dbfs": -20.79,
+    "near_full_scale_samples": 88
+  },
+  "roles": [
+    "door-contact"
+  ],
+  "style_hints": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B8"
+  ]
+}

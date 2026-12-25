@@ -1,0 +1,45 @@
+{
+  "id": "rubberduck-general-100-2-sfx100v2-stones-02",
+  "title": "sfx100v2 stones 02",
+  "kind": "sfx",
+  "category": "stone-foley",
+  "tags": [
+    "stone-foley",
+    "one-shot"
+  ],
+  "author": "rubberduck",
+  "source_id": "rubberduck-general-100-2",
+  "source_url": "https://opengameart.org/content/100-cc0-sfx-2",
+  "original_filename": "sfx100v2_stones_02.ogg",
+  "original_sha256": "23f8c7335eb656ea759899946ed665712ec41f4572656f421f7f5652bea66279",
+  "sha256": "23f8c7335eb656ea759899946ed665712ec41f4572656f421f7f5652bea66279",
+  "canonical_pcm_sha256": "2b3cfee25543566aa27ad45cfdc64c8b5993a555e95b000a6d00f1650bdba733",
+  "duration": 0.555375,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 12558,
+  "path": "audio/rubberduck-general-100-2/sfx100v2_stones_02.ogg",
+  "roles": [],
+  "loopable_from_source": false,
+  "source_role": "one-shot",
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass"
+  },
+  "review_note": "Source-description and source-filename category only; no invented detailed action labels. Level and timing must be auditioned in the destination shot.",
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/rubberduck-general-100-2/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "100 CC0 SFX #2 - rubberduck (https://opengameart.org/content/100-cc0-sfx-2), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "style_hints": []
+}

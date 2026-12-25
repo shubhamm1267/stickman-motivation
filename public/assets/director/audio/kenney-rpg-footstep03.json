@@ -1,0 +1,57 @@
+{
+  "id": "kenney-rpg-footstep03",
+  "title": "Footstep03",
+  "kind": "sfx",
+  "category": "footstep",
+  "tags": [
+    "contact",
+    "walk",
+    "脚步"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-rpg",
+  "source_url": "https://kenney.nl/assets/rpg-audio",
+  "path": "audio/kenney-rpg/footstep03.ogg",
+  "sha256": "a86756b9af9f370455ab47844239bb07fd1bee7a113068c91f0fcd9b72703fae",
+  "original_sha256": "a86756b9af9f370455ab47844239bb07fd1bee7a113068c91f0fcd9b72703fae",
+  "original_filename": "footstep03.ogg",
+  "canonical_pcm_sha256": "725d4feceda67a0d02ff961e53388a827eea54817cd0cd31329fc6508358700f",
+  "duration": 0.269021,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 10559,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-rpg/original-license-1.txt",
+      "evidence/kenney-rpg/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "RPG Audio — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": 3.15,
+    "rms_dbfs": -17.61,
+    "near_full_scale_samples": 24
+  },
+  "roles": [
+    "walk"
+  ],
+  "style_hints": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B8"
+  ]
+}

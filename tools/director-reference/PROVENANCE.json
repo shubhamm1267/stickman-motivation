@@ -1,0 +1,393 @@
+{
+  "repository": "https://github.com/doorlessai/stickman-video-director",
+  "commit": "fe587eb7ffb79d36af65e1d264fb1878eefe3f0a",
+  "license": "MIT code; media retain individual upstream licenses",
+  "snapshot": "selected source, not a complete checkout",
+  "files": [
+    {
+      "path": "CC0-1.0.txt",
+      "sha256": "b43732f4c1463b087cf10d4daf8d8766514b2bf8f21bc5ef50905f95be227726",
+      "size": 32223
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "39db520f9483ddb84418c21d59547f39da00083bf2dae1039166299d64f715c3",
+      "size": 1093
+    },
+    {
+      "path": "skills/directing-stickman-videos/SKILL.md",
+      "sha256": "86ad6862f58129e9a0014cd45b77bf16478edc665dcfe2419a40226a1ccdb734",
+      "size": 19664
+    },
+    {
+      "path": "skills/directing-stickman-videos/references/b-action-review.md",
+      "sha256": "63d8fb19fe4f2f26e2fa139ce27f8748f6c10f66894c23af492760a0242fff8a",
+      "size": 12850
+    },
+    {
+      "path": "skills/directing-stickman-videos/references/b10-performance-direction.md",
+      "sha256": "45cf090c518a2fafdea57467431c7e362b5c4eb7aa52a5a3abcee95f559979e2",
+      "size": 12652
+    },
+    {
+      "path": "skills/directing-stickman-videos/references/b3-semantic-motion.md",
+      "sha256": "f083a8faf8bacc5e6584f000d3a40a0c74b8cd3b201f3a767b349971108be441",
+      "size": 13045
+    },
+    {
+      "path": "skills/directing-stickman-videos/references/b6-actions.md",
+      "sha256": "6838d6e65fc4a1e5b80d99f0ad9a58ede8a0232c9814f0a58f2a9ad2bacfefda",
+      "size": 5869
+    },
+    {
+      "path": "skills/directing-stickman-videos/references/b6-puppet-api.md",
+      "sha256": "78965411eb90f207c106eae369e0118254001b33baba07c35bd2d916f7b7fd54",
+      "size": 19152
+    },
+    {
+      "path": "skills/directing-stickman-videos/references/b6-studio.md",
+      "sha256": "063b8b1090f88d000cf7a300819e26ed6af166628e13e303be8ff0fa28c8af87",
+      "size": 15139
+    },
+    {
+      "path": "skills/directing-stickman-videos/references/narrative-blueprints.md",
+      "sha256": "995ab513ca5a6df94cd5ac6b36127f917bbf34a21d97b5cb95da1e97e90f3bc5",
+      "size": 17342
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b-acting.cjs",
+      "sha256": "6c9626d82ba168473d7047d41341fee516961d58de11a92bd93f2460bb7a31d2",
+      "size": 3400
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b-action-review.mjs",
+      "sha256": "0c219838c11e4a8dfcfa7335e4dec8596e53c0ff0d84065a7b0c44a142cb2d96",
+      "size": 6971
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b-code-motion-kit.mjs",
+      "sha256": "a9e1b008b6a6c5b4b9002d8bc08356d595f983c2442cba0bd305ed809a582922",
+      "size": 25113
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b-staging.cjs",
+      "sha256": "7764717a95baf5cdaaf5ae28749b0a3f520fae2877ce92c569aa77fbe5fc0909",
+      "size": 6383
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b-style-motion-geometry.mjs",
+      "sha256": "5d9506be5e8e9c84bf134b05fd9fdc69e99d864dc50174e061e30b94b1bb12f2",
+      "size": 6306
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b3-graphics.mjs",
+      "sha256": "1282780fd93ce43207e580d629e1f08e54a9a61bc167b39557473bd9dfbc7a17",
+      "size": 7567
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6-studio-profile.mjs",
+      "sha256": "56274c30deffad407140f96cbefea113c25d532cb0ada164b88bc1a14aaa0e1d",
+      "size": 6453
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6-studio.mjs",
+      "sha256": "7fbdaa08eb0faa5c83ee1d99d44b480470959a6db8c99c6ee956abbcda05b32b",
+      "size": 11332
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/kit.py",
+      "sha256": "42c1e3d427c7c65a757c8fc1f568080a567fef62981a6c74c3fb2bb41691573a",
+      "size": 3040
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/sound.py",
+      "sha256": "64be61ed0f1438837cb1930378a270a02953194bd5d4d86bc6373ead3c788524",
+      "size": 5708
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/stage.py",
+      "sha256": "5b65041b45b6dd2bf7e0cb65c3184216c4bcaf3325ff42987d4f5bcc871a6b9d",
+      "size": 8188
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/echo.py",
+      "sha256": "8a7cdb594e758e3443c7b2dcbab08b0c852093b29c5f9086490a14b1f6f71d9e",
+      "size": 15595
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/race.py",
+      "sha256": "c6ee9e6f03945fea627fd69ba5ea8ad0633185428f1b55964ea0a033a6b570b0",
+      "size": 14639
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/score.py",
+      "sha256": "59d909a1cd8e2cddf1468c2a3811194af27bd4e8d03f39db709b7beb3767de38",
+      "size": 4094
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/wish.py",
+      "sha256": "1ee1fc6c14d22335011747d424417069f6d25d1d4500fe33ca6b0df86c76ae03",
+      "size": 15586
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/__init__.py",
+      "sha256": "acf7285b1f08a85d4e9c1bee73d130128a441b455a7bfa0df8762ec9039fc15a",
+      "size": 56
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/echo/pauses.json",
+      "sha256": "183bd3e333edb6b61cd940cd4110fb4e55df134bb45a4ff81a21bd72884cc14d",
+      "size": 102
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/echo/tall.json",
+      "sha256": "99a8f2bd18bf13ca0c796e245a00db309b91c664aaa44fa5735fab31bb95fbd0",
+      "size": 1087
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/echo/wide.json",
+      "sha256": "00dbfbd9be7b20cfa686e7cd5d3d50788f0a097d9d2a971a8e9e747794111dc5",
+      "size": 744
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/echo/words.json",
+      "sha256": "31c6eb6376c48d7bb0076d3dcfe0a8af672e2c6a0aababba57ee025a038c5e09",
+      "size": 2276
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/race/pauses.json",
+      "sha256": "2617fae0c0e3fefa34e8557d6bc783cd532fd7995a8417bfd6d7fc5755f6eb74",
+      "size": 51
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/race/tall.json",
+      "sha256": "68e4379301e6e86601b86eadb29aacf1c2d376c0af3b05d9a69bd2d7d8c59296",
+      "size": 1166
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/race/wide.json",
+      "sha256": "b26e88475727f31f032dcc4e7d127e0759cb924971c0a69abc4d3fd1dad5ae51",
+      "size": 765
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/race/words.json",
+      "sha256": "aa7aa7f567b0f74a4c0c9d41cbb04eeef732fa1b54485e9bb6bedf05b89919d0",
+      "size": 2565
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/wish/pauses.json",
+      "sha256": "f032434cfb015bf1c7112a2b77a01d578ff88efc987e1a331d3beb65bbf5deaa",
+      "size": 85
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/wish/tall.json",
+      "sha256": "e982b28630758a0bcd060265cc3da56f71568724f0bada3ad8da44b40cca85bf",
+      "size": 1105
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/wish/wide.json",
+      "sha256": "06272fb3eec6f264a7b575fc018b3c6f3e0c703db3a37ebb8d5be788b96cd5bc",
+      "size": 751
+    },
+    {
+      "path": "skills/directing-stickman-videos/scripts/b6_author/examples/wish/words.json",
+      "sha256": "7508bc30d6e3153b5a2852efbcd178306734596145528b59da1d6c54ef0f99df",
+      "size": 2446
+    },
+    {
+      "path": "skills/directing-stickman-videos/examples/b10-window/motion.cjs",
+      "sha256": "19f78eb497e9c3db58c0245336d4ec2582e68cca09513aa8b95de63dddc5375d",
+      "size": 9021
+    },
+    {
+      "path": "skills/directing-stickman-videos/examples/b10-window/stage.cjs",
+      "sha256": "ecaa0205cb896171a7462c7b30cfe571b27f4743204bdd96d0c456d39ae5fb7a",
+      "size": 16169
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b-audio-library/catalog.json",
+      "sha256": "83e5eae2452b5010e8b62eceeacefddfd28aba5fc85f976f788ddb9d3497fdf6",
+      "size": 1788403
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b-audio-library/CREDITS.md",
+      "sha256": "8c8ee24034a8c5522ba97f084ce1e09d827dc57cb0d8be442a3b4f43142ebffa",
+      "size": 53268
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b-audio-library/INDEX.md",
+      "sha256": "d0530615af0602495ac7662ae4484e3c95e3b4078ea49467e2fbf1ccbd78146f",
+      "size": 194453
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/reference/beam.mp4",
+      "sha256": "3f6a34be32f0ce881173b15726bca35c635c3451acffec6fdc0183b549df5494",
+      "size": 5750441
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/reference/rock.mp4",
+      "sha256": "c506fbb03596037d5119d1fb9b6c77bffc447c255c90d2d571cbcb9f477b256e",
+      "size": 6077429
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/reference/zip.mp4",
+      "sha256": "f4e5169a326595e031fcce75b5c2bd4c5870253897e0face116cc2401b68dac9",
+      "size": 7608402
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/acting.h",
+      "sha256": "4904f54fe925793ede20995a22bfbd6354fc766fc9cbaf551e625548386818b6",
+      "size": 4938
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/actors.h",
+      "sha256": "edf0df9d7d4fec2792879adb3fa56d0ca8d77f3bf819d2820d64b327db8b3cf4",
+      "size": 15105
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/air.wgsl",
+      "sha256": "4286a1101bc7773718ee47cd88f1210b8eb17155ac910d86e80be1e762b1de5a",
+      "size": 65059
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/b6.h",
+      "sha256": "99dc36a336a95ee1a4b5ed169d42ea7e2331bf55158e54b37abd9f6e8ecc6d29",
+      "size": 1647
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/brush.wgsl",
+      "sha256": "2d0e200d534b17ae841938cc4960f0f19fede89fa37376f8df796e74e8265385",
+      "size": 54760
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/chestnut.h",
+      "sha256": "068ec3b3f06944e71dd415bffdd4f97ea23290de3b8e2074362c71f62c9a7446",
+      "size": 15772
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/common.h",
+      "sha256": "84bac32040c4d8306169b6a3ad7662e911e826ba36bceabfb36d75869836614f",
+      "size": 4016
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/couture.h",
+      "sha256": "a27cb94c2ad97498cde81f36c06692f05dfde40210b381f03e897f112dc89886",
+      "size": 5486
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/cutter.h",
+      "sha256": "5459141a8d28abe380e38187e428f5a80f358cfab1c48c4d9bc840341c90718a",
+      "size": 6915
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/deckhand.h",
+      "sha256": "a5d38a4ef1c22e9d34b209cb5b9947dbe8b8e129f3e47a96af9d1def709a91dc",
+      "size": 9020
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/edit.h",
+      "sha256": "710c52d3259e85fa77c6386a8cbe2b0ccb7cd7758d65da47913935af9972fc5e",
+      "size": 14531
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/footpath.h",
+      "sha256": "6b7bce46d61356664e8cdfdfdceefc9f63fb2b77375f6232b89a891e8f8a89b1",
+      "size": 1814
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/greenway.h",
+      "sha256": "1c4a547ab75dd1c5526750b4de7eeb1a71615d7d8d940b534629597e4647c778",
+      "size": 3019
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/helm.h",
+      "sha256": "f2a628c2768f97023135b835bad08de6c8f438a04adebc049ddf1ecdb2032ae1",
+      "size": 5240
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/illustrate.py",
+      "sha256": "cd47357771b452138f411b56bdd24272460283f054e20d6d3c1171581ea4f5df",
+      "size": 13251
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/market.h",
+      "sha256": "a49f8b4fa44bac60d9ebb047d68aadbcbb8838c236303e158e67685c8400054b",
+      "size": 2255
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/meadow.h",
+      "sha256": "f26c2502f78b4be8c9bc32cff62cd0bbc78241d4103f87cb37daeac51f70a622",
+      "size": 8380
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/nib.h",
+      "sha256": "630dae77b4a38ec9c612fd23b9f1460ed49976ba68baaafce2520a226ea80515",
+      "size": 2197
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/orchard.h",
+      "sha256": "fb8667567e80b7f6962d9d9ddc50ff5d01d5787ce50efac5a2889a6f8ce831a2",
+      "size": 4259
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/potting.h",
+      "sha256": "09c85b46c6dbb5a9d6ecef41c37a12415763e407c3304f52c8755964a48176c6",
+      "size": 6316
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/scene.h",
+      "sha256": "85997d29d7f10e03db6de65cffbb16964aaa84a2e55bde63c8767829732f47d1",
+      "size": 23443
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/sea.h",
+      "sha256": "5ac59d2e6eb91f0441bfb72c838aa1d401103dd525dca26cbdd63a4fb1c82721",
+      "size": 37784
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/snail.h",
+      "sha256": "e6ebc40fb51f357beab02af01a2b71ef0e9df9570b9c76a3d4e8ff10fa3ac77c",
+      "size": 5403
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/stage.cpp",
+      "sha256": "35c6e2c759d2b0e3de85f8c8a381de35810aedf129e6cd3c9d0862ca1e209eef",
+      "size": 3104
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/straw.h",
+      "sha256": "e3f8e7b593647f13e7a82910c0eea48da335116c0dc67edd8bd60d0a46849006",
+      "size": 6275
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/studio.h",
+      "sha256": "202d9a860df7f7de18a9090612f601b36ef9c536d6a21a464d3c084a6625a11a",
+      "size": 40119
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/trellis.h",
+      "sha256": "e8821a5fbde957eb45d99a9351f371e4f96c97a9ff7e3d6ae6c51ceee4d39ff7",
+      "size": 3215
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/verge.h",
+      "sha256": "e90b58c4a1b2e3fd90f46bb1c833ec8ae08df0e7ce181257e343e7645d94b4ee",
+      "size": 9549
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/wardrobe.h",
+      "sha256": "17fddac94b0d9d91cc02407f66a6e7fd7bf51afae53c13af1aab7f8a0287bef2",
+      "size": 1358
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/world.h",
+      "sha256": "b0474e8b9da8b899e49db31a3f5a8cfd757099c3ee16531cd648a86aa893770d",
+      "size": 21307
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b6/studio/src/zip.h",
+      "sha256": "d969f2e37568996ab4f2ce5c93e8919ba4b22de7a4a478841055c09c19ea7991",
+      "size": 8202
+    }
+  ]
+}

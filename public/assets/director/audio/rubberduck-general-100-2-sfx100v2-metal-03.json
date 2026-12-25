@@ -1,0 +1,45 @@
+{
+  "id": "rubberduck-general-100-2-sfx100v2-metal-03",
+  "title": "sfx100v2 metal 03",
+  "kind": "sfx",
+  "category": "metal-foley",
+  "tags": [
+    "metal-foley",
+    "one-shot"
+  ],
+  "author": "rubberduck",
+  "source_id": "rubberduck-general-100-2",
+  "source_url": "https://opengameart.org/content/100-cc0-sfx-2",
+  "original_filename": "sfx100v2_metal_03.ogg",
+  "original_sha256": "53eb198a955b61962b6ca88461379236b08d2d0eec5807570339946b10117cab",
+  "sha256": "53eb198a955b61962b6ca88461379236b08d2d0eec5807570339946b10117cab",
+  "canonical_pcm_sha256": "692a39a650bb8f20a41d6571ca49c27ea9447122126150e26ec42576308a071c",
+  "duration": 0.285104,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 7971,
+  "path": "audio/rubberduck-general-100-2/sfx100v2_metal_03.ogg",
+  "roles": [],
+  "loopable_from_source": false,
+  "source_role": "one-shot",
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass"
+  },
+  "review_note": "Source-description and source-filename category only; no invented detailed action labels. Level and timing must be auditioned in the destination shot.",
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/rubberduck-general-100-2/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "100 CC0 SFX #2 - rubberduck (https://opengameart.org/content/100-cc0-sfx-2), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "style_hints": []
+}

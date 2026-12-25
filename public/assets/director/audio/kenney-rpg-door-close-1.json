@@ -1,0 +1,58 @@
+{
+  "id": "kenney-rpg-door-close-1",
+  "title": "Door Close 1",
+  "kind": "sfx",
+  "category": "door-wood",
+  "tags": [
+    "creak",
+    "door",
+    "木头",
+    "门"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-rpg",
+  "source_url": "https://kenney.nl/assets/rpg-audio",
+  "path": "audio/kenney-rpg/doorClose_1.ogg",
+  "sha256": "834d29c60a8a8bfb50b158cdb6b7dfa8f02812a408a1ee9703d038dfab0b1aeb",
+  "original_sha256": "834d29c60a8a8bfb50b158cdb6b7dfa8f02812a408a1ee9703d038dfab0b1aeb",
+  "original_filename": "doorClose_1.ogg",
+  "canonical_pcm_sha256": "008aa500dad5afca2e78bacbb2b3270df318e0b004f8e0c427360ac3bf877efa",
+  "duration": 0.675042,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 18564,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-rpg/original-license-1.txt",
+      "evidence/kenney-rpg/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "RPG Audio — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": 3.35,
+    "rms_dbfs": -15.43,
+    "near_full_scale_samples": 172
+  },
+  "roles": [
+    "door-contact"
+  ],
+  "style_hints": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B8"
+  ]
+}

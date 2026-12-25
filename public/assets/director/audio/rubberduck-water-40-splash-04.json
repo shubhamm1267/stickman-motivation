@@ -1,0 +1,47 @@
+{
+  "id": "rubberduck-water-40-splash-04",
+  "title": "splash 04",
+  "kind": "sfx",
+  "category": "water-splash",
+  "tags": [
+    "water-splash",
+    "one-shot"
+  ],
+  "author": "rubberduck",
+  "source_id": "rubberduck-water-40",
+  "source_url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+  "original_filename": "splash_04.ogg",
+  "original_sha256": "58dddea3843b89e9504e6f174ea49cd061b1002bb6ae8a94f358409fabb8340a",
+  "sha256": "58dddea3843b89e9504e6f174ea49cd061b1002bb6ae8a94f358409fabb8340a",
+  "canonical_pcm_sha256": "8dbd99c4534553323f077e103d9c4b21f58bdf92e6cfa2ac983c19bd91126b9a",
+  "duration": 1.010646,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 46571,
+  "path": "audio/rubberduck-water-40/splash_04.ogg",
+  "roles": [
+    "water-action"
+  ],
+  "loopable_from_source": false,
+  "source_role": "one-shot",
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass"
+  },
+  "review_note": "Source-description and source-filename category only; no invented detailed action labels. Level and timing must be auditioned in the destination shot.",
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/rubberduck-water-40/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "40 CC0 water / splash / slime SFX - rubberduck (https://opengameart.org/content/40-cc0-water-splash-slime-sfx), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "style_hints": []
+}

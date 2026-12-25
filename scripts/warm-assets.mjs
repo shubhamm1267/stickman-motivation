@@ -1,0 +1,3 @@
+import {catalog,matchAssets,installModel,installTexture} from '../server/asset-library.mjs';
+const c=await catalog();for(const query of ['wooden bucket','wooden ladder','cross pein hammer','brass diya lantern','painted wooden bench']){const item=matchAssets(c.assets,query)[0];if(!item){console.log(`No match: ${query}`);continue;}try{await installModel(item,Date.now()+20000);console.log(`Installed CC0 model: ${item.id}`);}catch(e){console.log(`Skipped ${item.id}: ${e.message}`);}}
+const item=matchAssets(c.assets,'dark wooden planks','texture')[0];if(item)try{await installTexture(item,'wood',Date.now()+25000);console.log(`Installed texture maps: ${item.id}`);}catch(e){console.log(`Texture: ${e.message}`);}

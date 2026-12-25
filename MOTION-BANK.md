@@ -1,0 +1,24 @@
+The role catalog is `src/studio/role-catalog.json`. The server schema, automatic role rotation, browser types, colours and timing read this same catalog. Add a key with a pacing profile to extend it; there is no separate 16-role whitelist. The current catalog has 98 character tendencies, grouped into five pacing families. These are narrative roles, not 98 distinct physical actions. Gemini controls their task-specific choices, effort, events and outcome. Rotation prioritizes roles with fewer appearances across the saved history.
+
+`python tools/import_cmu_bank.py --workers 12` imports all 2,548 BVH recordings indexed by the una-dinosauria CMU mirror. Raw files stay in `tools/.vendor`, outside the portable ZIP. Each source is verified against its Git blob digest. Each recording becomes a compact 15-joint pose file with its original duration, source-rate metadata and source checksum. The synthetic first-frame T-pose is excluded. Poses are sampled at approximately 30 Hz and interpolated during the 60 FPS live recording; this does not create new captured motion detail. Downloads resume from verified cached files.
+
+The compact files and searchable catalog live in `public/assets/motions/cmu`. `GET /api/motions?q=squat&category=exercise&offset=0&limit=50&ready=true` searches the catalog. `GET /api/roles` reports the role profiles. The browser fetches only the individual capture files selected by its storyboard, never the whole bank. Missing practice clips cause an explicit error rather than a silent generic walking substitute.
+
+The `practice` scene uses real contact-free exercise recordings. Its assigned capture IDs and recorded descriptions are supplied to Gemini, validated on return and played at approximately their original speed with recovery pauses. It does not loop a whole capture or squeeze it into a short cue. Labels say TRAINING rather than inventing repetition counts or travel distances. Scenes not previously generated receive priority in automatic rotation.
+
+All recordings are available to the motion loader and review tools, but a converted recording is not automatically approved for an arbitrary interaction. The automatic practice filter currently accepts bounded, sufficiently long, prop-free exercise captures. Tool strikes, rope climbing, bar work and pushing retain their dedicated contact choreography. Dance, partner interactions, chair work and object-dependent captures must not be substituted into those scenes. Many recordings are variations or contain multiple actions: 2,548 recordings does **not** mean 2,548 distinct, fully choreographed action types.
+
+`python tools/verify_cmu_bank.py` checks every compact file's checksum, frame count, finite coordinates, removed horizontal root motion and limb-length stability. Numerical QA cannot establish convincing acting, ground contacts or prop alignment for every recording. `node scripts/practice-scene-check.mjs` runs a labelled QA fixture in the browser; it is separate from the fresh one-button Gemini generation test in `scripts/browser-check.mjs --record`.
+
+Sources and notices:
+
+- CMU BVH mirror: https://github.com/una-dinosauria/cmu-mocap — conversion and original CMU notices are included under `public/assets/motions`.
+- HumanML3D: https://github.com/EricGuo5513/HumanML3D — its code and representation were reviewed; the existing importer accepts user-provided permitted arrays. AMASS/SMPL assets requiring registration are not bundled or represented as downloaded.
+- Stickman Video: https://github.com/nispa/stickman-video — Remotion/SVG reference code; this is not a 2,000-motion dataset.
+- 3D Animator Skill: https://github.com/studioigor/3d-animator-skill — BVH/FK tooling reference, with its MIT notice included. It is not itself a motion corpus.
+
+The portable package includes compact recordings and the shared role catalog. It excludes the multi-gigabyte raw BVH cache and does not prove Android recording performance. Report measured capture FPS separately from the MP4 frame rate.
+
+Recording preparation waits for three consecutive encoded data chunks without a long chunk gap before starting the story and music. The server also measures the actual encoded frame gap in the first three story seconds and displays a warning when that exceeds 150 ms; average JavaScript render FPS alone cannot prove a stall-free capture. This check reports overload and does not synthesize missing frames.
+
+Validation on 2026-12-21: 52 tests, typecheck and production build passed. All 2,548 compact recordings passed numerical verification (91.7 MiB binary data). A fresh one-button Gemini dunes film with Enthusiasm and Self-control measured 59.97 FPS, with a maximum opening encoded gap of 25 ms. A controlled replay of the new practice scene measured 59.31 FPS, with a 28 ms opening gap. These measurements do not guarantee the same rate on another device.

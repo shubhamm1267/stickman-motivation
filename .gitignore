@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.angular/
+data/
+exports/
+artifacts/
+native/build/
+tools/.vendor/
+tools/.tmp/
+__pycache__/
+*.log
+
+release/
+.termux-runtime/
+
+# Reference videos stay local; publish code and license metadata only.
+tools/director-reference/**/*.mp4
+tools/director-reference/**/*.webm
