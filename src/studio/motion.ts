@@ -1,3 +1,5 @@
+import activityCatalog from './activity-catalog.json';
+import {isActivity} from './activities';
 import {rollingFoot} from './director-performance';
 import {hitEnvelope} from './action-envelope';
 import {clamp,laneState} from './timing';
@@ -26,7 +28,7 @@ export function pullLift(cycle:number){const p=((cycle%1)+1)%1;return p<.32?smoo
 export function eventEnvelope(event:StoryEvent,t:number){const age=t-event.at;if(age<0)return 0;const length=event.kind==='injury'?2.4:event.kind==='collapse'?3:1.8;return smooth(age/.22)*(1-smooth((age-length*.55)/(length*.45)));}
 export function actorEvent(story:Story,lane:number,t:number){let fall=0,injury=0,recovery=0;for(const e of story.events||[]){if(e.lane!==lane)continue;const amount=eventEnvelope(e,t)*e.strength;if(e.kind==='fall'||e.kind==='stumble')fall=Math.max(fall,amount);if(e.kind==='injury')injury=Math.max(injury,amount);if(e.kind==='recover')recovery=Math.max(recovery,amount);}return{fall,injury,recovery};}
 export function quitBlend(lane:Lane,t:number,duration:number){const at=(duration-3)*lane.quitAt;return lane.quitAt<1?smooth((t-at)/.8):0;}
-export function defaultWorld(story:Story){return story.world||({mining:'quarry',pullups:'nightgym',sprint:'forest',river:'river',lava:'volcano',dunes:'desert',climb:'glacier',bridge:'river',cart:'workshop',boulder:'quarry',delivery:'city',practice:'nightgym'} as const)[story.arena];}
+export function defaultWorld(story:Story){return story.world||(isActivity(story.arena)?activityCatalog[story.arena].worlds[0] as import('./types').World:({mining:'quarry',pullups:'nightgym',sprint:'forest',river:'river',lava:'volcano',dunes:'desert',climb:'glacier',bridge:'river',cart:'workshop',boulder:'quarry',delivery:'city',practice:'nightgym'} as const)[story.arena]);}
 export function groundHeight(arena:string,x:number,relief=1){return arena==='dunes'?relief*(.15+.18*Math.sin(x*.85)+.10*Math.sin(x*1.9)):arena==='climb'?0:0;}
 export function cameraDirection(story:Story,t:number){
  let focus=-1,zoom=1,weight=0;

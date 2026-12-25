@@ -1,3 +1,5 @@
+import activityCatalog from './activity-catalog.json';
+import {activityColumns,isActivity,activityFrame,defaultChallenge} from './activities';
 import {cameraAt} from './director-performance';
 import {missionScenes,stageAt} from './mission';
 import {safeSectionCrop} from './framing';
@@ -47,13 +49,13 @@ export class StudioEngine{
   const header=c.createLinearGradient(0,0,0,350);header.addColorStop(0,'#020405fa');header.addColorStop(.75,'#020405d9');header.addColorStop(1,'#02040500');c.fillStyle=header;c.fillRect(0,0,1080,350);
   this.text(this.story.hook,540,142,49,'#eeeae2',970);this.text(this.story.title,540,208,23,accents[this.story.accent],930,2);
   if(this.story.objective)this.text((this.story.chapter?`${this.story.chapter.index}/${this.story.chapter.total} / `:'')+this.story.objective,540,252,24,'#becbd4',950);
-  const columns=this.story.arena==='pullups'||this.story.arena==='climb',beat=currentBeat(this.story,t);
+  const columns=this.story.arena==='pullups'||this.story.arena==='climb'||activityColumns(this.story.arena),beat=currentBeat(this.story,t);
   if(columns){
    if(this.story.arena==='pullups')this.text(`DAY ${beat.day}`,540,345,96,'#eeeae2',900);
-   else this.text('THE NEXT HANDHOLD',540,345,60,'#eeeae2',900);
+   else this.text(this.story.arena==='hang'?'HOLD STEADY':'THE NEXT HANDHOLD',540,345,60,'#eeeae2',900);
    this.story.lanes.forEach((l,i)=>{const x=540+(i-(this.story.lanes.length-1)/2)*320;this.text(l.label,x,465,32,roleCatalog[l.trait].color,300,1);this.text(this.story.arena==='pullups'?laneScore(l,this.story,t).toLocaleString():`${Math.round(laneState(l,t,this.story.duration).progress*100)}%`,x,530,58,'#eeeae3',280);});
   }else if(!columns){
-   this.story.lanes.forEach((l,i)=>{const lane=this.stage.lanes[i],p=this.project(-4.05,lane.floor+2.1,0);if(p.y<330||p.y>1570)return;const y=p.y,color=roleCatalog[l.trait].color;c.fillStyle=color;c.beginPath();c.arc(72,y-3,4,0,Math.PI*2);c.fill();this.text(l.label,94,y,29,color,700,1,'left');const state=laneState(l,t,this.story.duration),status=state.quit?'WALKED AWAY':state.resting?'REST. RETURN.':this.story.arena==='practice'?'TRAINING':`${Math.round(state.progress*100)}%`;this.text(status,990,y,24,state.quit?'#727c82':'#a2adb0',260,0,'right');});
+   this.story.lanes.forEach((l,i)=>{const lane=this.stage.lanes[i],p=this.project(-4.05,lane.floor+2.1,0);if(p.y<330||p.y>1570)return;const y=p.y,color=roleCatalog[l.trait].color;c.fillStyle=color;c.beginPath();c.arc(72,y-3,4,0,Math.PI*2);c.fill();this.text(l.label,94,y,29,color,700,1,'left');const state=laneState(l,t,this.story.duration),status=state.quit?'STOPPED':state.resting?'REST. RETURN.':isActivity(this.story.arena)?(['hold','route'].includes(activityCatalog[this.story.arena].unit)?`${Math.round(state.progress*100)}%`:`${Math.floor(activityFrame(this.story.arena,state.cycle,state.progress,t,this.story.challenge||defaultChallenge).cycle)} / ${(this.story.challenge||defaultChallenge).target}`):this.story.arena==='practice'?'TRAINING':`${Math.round(state.progress*100)}%`;this.text(status,990,y,24,state.quit?'#727c82':'#a2adb0',260,0,'right');});
   }
   if(shot.focus>=0&&shot.weight>.45){const lane=this.stage.lanes[shot.focus];const label=columns?this.story.lanes[shot.focus].label:this.story.arena==='mining'?materials[this.story.material||'rock']:({river:'THE CURRENT',lava:'THE SAFE CROSSING',dunes:'THE LONG DUNE',bridge:'THE NEXT PLANK',sprint:'THE NEXT STEP'} as Record<string,string>)[this.story.arena];this.text(label||defaultWorld(this.story).toUpperCase(),540,297,24,accents[this.story.accent],900,2);}
   const next=this.story.beats.find(b=>b.at>beat.at)?.at||this.story.duration;const alpha=smooth((t-beat.at)/.22)*(1-smooth((t-next+.3)/.3));const line=beat.text.slice(0,Math.max(0,Math.floor((t-beat.at)*35)));
@@ -66,12 +68,12 @@ export class StudioEngine{
  }
  private sectionZoom(shot:{focus:number;zoom:number;weight:number},t:number){
   if(shot.focus<0||shot.zoom<=1.001)return;
-  const columns=['pullups','climb'].includes(this.story.arena),lane=this.stage.lanes[shot.focus],w=this.canvas.width,h=this.canvas.height;
+  const columns=['pullups','climb'].includes(this.story.arena)||activityColumns(this.story.arena),lane=this.stage.lanes[shot.focus],w=this.canvas.width,h=this.canvas.height;
   // Each comparison lane owns its viewport. A close-up never covers another lane.
   const rect=columns?{x:(shot.focus/this.story.lanes.length)*w,y:h*.30,width:w/this.story.lanes.length,height:h*.51}:{x:0,y:Math.max(h*.18,this.project(0,lane.floor+2.04,0).y/1920*h),width:w,height:0};
   if(!columns)rect.height=Math.min(h*.84,this.project(0,lane.floor-.08,0).y/1920*h)-rect.y;
   if(rect.height<=0)return;
-  const bounds=lane.figure.worldBounds();if(lane.object){lane.object.group.traverse(o=>{if((o as T.InstancedMesh).isInstancedMesh)(o as T.InstancedMesh).computeBoundingBox();});bounds.union(new T.Box3().setFromObject(lane.object.group));}if(bounds.isEmpty())return;
+  const bounds=lane.figure.worldBounds();if(lane.object){lane.object.group.traverse(o=>{if((o as T.InstancedMesh).isInstancedMesh)(o as T.InstancedMesh).computeBoundingBox();});bounds.union(new T.Box3().setFromObject(lane.object.group));}if(lane.activity)bounds.union(new T.Box3().setFromObject(lane.activity.group));if(bounds.isEmpty())return;
   const projected=[];for(const x of [bounds.min.x,bounds.max.x])for(const y of [bounds.min.y,bounds.max.y])for(const z of [bounds.min.z,bounds.max.z]){const p=this.project(x,y,z);projected.push({x:p.x/1080*w,y:p.y/1920*h});}
   const xs=projected.map(p=>p.x),ys=projected.map(p=>p.y),subject={x:Math.min(...xs),y:Math.min(...ys),width:Math.max(...xs)-Math.min(...xs),height:Math.max(...ys)-Math.min(...ys)};
   const zoom=mix(1,Math.min(shot.zoom,columns?1.65:1.12),shot.weight),point=this.stage.focusPoint(shot.focus),focus=this.project(point.x,point.y,point.z);

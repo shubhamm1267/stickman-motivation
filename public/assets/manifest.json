@@ -1412,6 +1412,56 @@
       "bytes": 2750,
       "dependencies": 4,
       "sha256": "e06d59972ef910acde1cc64f9450ddb9c12dcd052031bc9982a7c46e108f6111"
+    },
+    {
+      "id": "Barrel_02",
+      "name": "Barrel 02",
+      "kind": "model",
+      "tags": [
+        "barrel",
+        "water",
+        "plastic",
+        "garage",
+        "warehouse",
+        "industrial",
+        "storage",
+        "drums",
+        "cylindrical",
+        "industrial",
+        "containers",
+        "collection: the_shed"
+      ],
+      "source": "https://polyhaven.com/a/Barrel_02",
+      "license": "CC0",
+      "role": "model",
+      "localUrl": "/assets/models/Barrel_02/Barrel_02.gltf",
+      "bytes": 2639,
+      "dependencies": 4,
+      "sha256": "82204368af4d7211c440e7ebcd30979f48ba349d4439f3bf0212f86d4ba5d9d8"
+    },
+    {
+      "id": "barrel_stove",
+      "name": "Barrel Stove",
+      "kind": "model",
+      "tags": [
+        "urban",
+        "city",
+        "night",
+        "fire",
+        "heating",
+        "outdoor",
+        "barrel",
+        "industrial",
+        "containers",
+        "collection: hidden_alley"
+      ],
+      "source": "https://polyhaven.com/a/barrel_stove",
+      "license": "CC0",
+      "role": "model",
+      "localUrl": "/assets/models/barrel_stove/barrel_stove.gltf",
+      "bytes": 2747,
+      "dependencies": 4,
+      "sha256": "33006d0166cda06b377b749553571220c9dcbb6f89d42d123d74d0308cf4df32"
     }
   ]
 }

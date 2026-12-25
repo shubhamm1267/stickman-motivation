@@ -6,7 +6,7 @@ export function repetitionReason(story,history){
  const a=grams(text(story));
  for(const prior of history.slice(0,24)){
   if(story.mission&&prior.mission){
-   const signature=s=>JSON.stringify(s.mission.stages.map(v=>({arena:v.arena,world:v.world,material:v.material,cargo:v.layout.cargoCount,obstacles:v.layout.obstacleCount,relief:Math.round(v.layout.terrainRelief*4),workload:Math.round(v.layout.workload*4),events:v.events.map(e=>e.kind)})));
+   const signature=s=>JSON.stringify(s.mission.stages.map(v=>({arena:v.arena,challenge:v.challenge,world:v.world,material:v.material,cargo:v.layout.cargoCount,obstacles:v.layout.obstacleCount,relief:Math.round(v.layout.terrainRelief*4),workload:Math.round(v.layout.workload*4),events:v.events.map(e=>e.kind)})));
    if(signature(story)===signature(prior))return 'Mission repeats the same action order, geometry and obstacle events; invent a different causal task sequence';
   }
   if(story.title?.toLowerCase()===prior.title?.toLowerCase())return 'The title was already used';

@@ -1,0 +1,175 @@
+{
+  "dips": {
+    "title": "Parallel-bar dips",
+    "worlds": [
+      "nightgym",
+      "forest",
+      "ruins"
+    ],
+    "goal": "Complete controlled dips with hands fixed to parallel bars",
+    "unit": "reps",
+    "soundQuery": "metal creak"
+  },
+  "pushups": {
+    "title": "Push-ups",
+    "worlds": [
+      "nightgym",
+      "coast",
+      "forest"
+    ],
+    "goal": "Complete push-ups with palms and toes planted",
+    "unit": "reps",
+    "soundQuery": "gym footsteps"
+  },
+  "rowing": {
+    "title": "Row a boat",
+    "worlds": [
+      "river",
+      "coast"
+    ],
+    "goal": "Row the boat across the marked water course",
+    "unit": "strokes",
+    "soundQuery": "rowing water splash"
+  },
+  "deadlift": {
+    "title": "Barbell deadlift",
+    "worlds": [
+      "nightgym",
+      "workshop"
+    ],
+    "goal": "Lift and lower the barbell with planted feet",
+    "unit": "reps",
+    "soundQuery": "barbell metal"
+  },
+  "jumprope": {
+    "title": "Jump rope",
+    "worlds": [
+      "nightgym",
+      "city",
+      "coast"
+    ],
+    "goal": "Complete rope rotations with a timed two-foot hop",
+    "unit": "jumps",
+    "soundQuery": "jump rope"
+  },
+  "cycling": {
+    "title": "Bicycle trainer",
+    "worlds": [
+      "nightgym",
+      "coast",
+      "forest"
+    ],
+    "goal": "Complete the stationary bicycle pedal session",
+    "unit": "turns",
+    "soundQuery": "bicycle chain"
+  },
+  "wallclimb": {
+    "title": "Climbing wall",
+    "worlds": [
+      "quarry",
+      "glacier",
+      "nightgym"
+    ],
+    "goal": "Climb the wall using alternating fixed hand and foot holds",
+    "unit": "route",
+    "soundQuery": "climbing grip"
+  },
+  "balancebeam": {
+    "title": "Balance beam",
+    "worlds": [
+      "nightgym",
+      "forest",
+      "ruins"
+    ],
+    "goal": "Cross the narrow raised beam with controlled steps",
+    "unit": "route",
+    "soundQuery": "wood footstep"
+  },
+  "dance": {
+    "title": "Step-touch routine",
+    "worlds": [
+      "nightgym",
+      "city",
+      "coast"
+    ],
+    "goal": "Complete a coordinated step-touch practice routine",
+    "unit": "phrases",
+    "soundQuery": "gym footsteps"
+  },
+  "kick": {
+    "title": "Target kick practice",
+    "worlds": [
+      "nightgym",
+      "forest",
+      "city"
+    ],
+    "goal": "Chamber, strike the padded target and return to stance",
+    "unit": "kicks",
+    "soundQuery": "punch bag hit"
+  },
+  "hang": {
+    "title": "Bar hang",
+    "worlds": [
+      "nightgym",
+      "forest",
+      "ruins"
+    ],
+    "goal": "Maintain a steady supported bar hang",
+    "unit": "hold",
+    "soundQuery": "metal creak"
+  },
+  "squats": {
+    "title": "Bodyweight squats",
+    "worlds": [
+      "nightgym",
+      "coast",
+      "forest"
+    ],
+    "goal": "Lower and stand with both feet planted",
+    "unit": "reps",
+    "soundQuery": "gym footsteps"
+  },
+  "lunges": {
+    "title": "Split-stance lunges",
+    "worlds": [
+      "nightgym",
+      "city",
+      "forest"
+    ],
+    "goal": "Complete controlled split-stance lunges",
+    "unit": "reps",
+    "soundQuery": "gym footsteps"
+  },
+  "plank": {
+    "title": "High plank hold",
+    "worlds": [
+      "nightgym",
+      "coast",
+      "forest"
+    ],
+    "goal": "Hold a high plank with palms and toes planted",
+    "unit": "hold",
+    "soundQuery": "gym footsteps"
+  },
+  "stepups": {
+    "title": "Step-ups",
+    "worlds": [
+      "nightgym",
+      "ruins",
+      "city"
+    ],
+    "goal": "Step onto the training block and return under control",
+    "unit": "reps",
+    "soundQuery": "gym footsteps"
+  },
+  "overheadpress": {
+    "title": "Overhead press",
+    "worlds": [
+      "nightgym",
+      "workshop"
+    ],
+    "goal": "Press the barbell overhead and return to the shoulders",
+    "unit": "reps",
+    "soundQuery": "barbell metal"
+  }
+}

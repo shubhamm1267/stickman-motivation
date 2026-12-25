@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {build} from 'esbuild';
 import {localStory,storySchema} from '../server/story.mjs';
-import {nextBrief} from '../server/automatic.mjs';
+import {automaticArenas,nextBrief} from '../server/automatic.mjs';
 import {repetitionReason} from '../server/novelty.mjs';
 const code=await build({entryPoints:['src/studio/contact-poses.ts'],bundle:true,platform:'node',format:'esm',write:false});
 const {pullupPose,climbingPose,groundedRecovery}=await import('data:text/javascript;base64,'+Buffer.from(code.outputFiles[0].text).toString('base64'));
@@ -21,6 +21,6 @@ test('two-actor scenes and all-finish outcomes work; weather must actually chang
 });
 test('action rotation avoids the last ten families and catches noun-swapped repeat scripts',()=>{
  assert(repetitionReason({moral:'Sustainable discipline wins again'},[]));
- const families=['mining','pullups','sprint','river','lava','dunes','climb','bridge','cart','boulder'];for(let i=0;i<20;i++)assert.equal(nextBrief(families.map(arena=>({arena}))).arena,'delivery');
+ const families=automaticArenas.filter(a=>a!=='delivery');for(let i=0;i<20;i++)assert.equal(nextBrief(families.map(arena=>({arena}))).arena,'delivery');
  const s=localStory({arena:'river'});assert(repetitionReason({...s,title:'A DIFFERENT TITLE'},[s]));assert.equal(repetitionReason({...localStory({arena:'climb'}),title:'NEVER BEFORE',hook:'A snapped promise becomes one carefully chosen foothold',moral:'The summit is earned through safer decisions',beats:[{text:'Test the first grip'},{text:'Choose the next hold'}]},[s]),'');
 });

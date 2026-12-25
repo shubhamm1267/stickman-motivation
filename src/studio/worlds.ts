@@ -1,3 +1,5 @@
+import {ActivityProps} from './activity-props';
+import {isActivity,activityColumns,activityFrame,defaultChallenge} from './activities';
 import {actingAt} from './director-performance';
 import {pullupPose,climbingPose,groundedRecovery} from './contact-poses';
 import {WeatherEffects} from './weather';
@@ -23,7 +25,7 @@ export class CutawayWall{
  carve(hit:number,progress:number){if(hit===this.hit)return;this.hit=hit;this.front=-1.1+clamp(progress)*4.35;const shape=new T.Shape();shape.moveTo(4.25,this.floor-.03);shape.lineTo(4.25,this.floor+1.95);shape.lineTo(this.front+.07,this.floor+1.95);for(let i=11;i>=0;i--){const y=this.floor+i/12*1.95;const jag=Math.sin(i*7.1+hit*.9)*.07+Math.sin(i*2.8)*.035;shape.lineTo(this.front+jag,y);}shape.closePath();const geometry=new T.ExtrudeGeometry(shape,{depth:.3,bevelEnabled:false,curveSegments:1});const position=geometry.attributes['position'],uv=geometry.attributes['uv'];for(let j=0;j<position.count;j++)uv.setXY(j,position.getX(j)*.55,(position.getY(j)-this.floor)*.55);uv.needsUpdate=true;this.mesh.geometry.dispose();this.mesh.geometry=geometry;}
 }
 export interface WorldLane{
- object?:StoryObject;figure:CharacterRig;floor:number;baseX:number;scale:number;wall?:CutawayWall;liquid?:LiquidSurface;gems?:T.Group;dropped?:T.Group;planks:T.Mesh[];lastHit:number;lastStep:number;lastSand:number;lastEvent:number;lastDrop:boolean;rootX:number;rootY:number;
+ activity?:ActivityProps;object?:StoryObject;figure:CharacterRig;floor:number;baseX:number;scale:number;wall?:CutawayWall;liquid?:LiquidSurface;gems?:T.Group;dropped?:T.Group;planks:T.Mesh[];lastHit:number;lastStep:number;lastSand:number;lastEvent:number;lastDrop:boolean;rootX:number;rootY:number;
 }
 export class WorldStage{
  private seas:LiquidSurface[]=[];private practicals:PracticalEffects;private motions?:MotionLibrary;lanes:WorldLane[]=[];particles:ParticleField;warnings:string[]=[];private rng:()=>number;private materials=new Map<string,T.MeshStandardMaterial>();private lineMaterials=new Map<string,T.LineBasicMaterial>();private ownedTextures:T.Texture[]=[];private loadedModels:T.Object3D[]=[];private environment?:T.Texture;private lastT=0;private world:string;private surface:Surface;private weather:WeatherEffects;private usedEvents=new Set<number>();
@@ -34,13 +36,14 @@ export class WorldStage{
   const warm=new T.PointLight(this.world==='volcano'?'#ff5010':'#e5ad65',this.world==='volcano'?14:3,16,2);warm.position.set(3,-.5,2);scene.add(warm);
   this.particles=new ParticleField(scene);this.practicals=new PracticalEffects(scene,story);
   const metal=this.mat('metal','#505a64',.34,.8),earth=this.mat(this.world==='forest'?'earth':this.surface,this.world==='forest'?'#48544a':surfaceColor[this.surface],.95),wood=this.mat('wood','#796346',.85),dark=this.mat('back','#293a46',1);
-  const columns=story.arena==='pullups'||story.arena==='climb';
+  const columns=story.arena==='pullups'||story.arena==='climb'||activityColumns(story.arena);
   story.lanes.forEach((lane,i)=>{
-   const floor=columns?-4.8:story.lanes.length===4?2.85-i*2.65:story.lanes.length===2?1.35-i*3.4:2.2-i*2.85,baseX=columns?(i-(story.lanes.length-1)/2)*2.8:-3.05,scale=columns?1.45:story.lanes.length===2?1.10:.93;
-   const figure=new CharacterRig('#f4f2e9',story.characterDesign);figure.group.scale.setScalar(scale);scene.add(figure.group);
+   const floor=columns?-4.8:story.lanes.length===4?2.85-i*2.65:story.lanes.length===2?1.35-i*3.4:2.2-i*2.85,baseX=columns?(i-(story.lanes.length-1)/2)*2.8:-3.05,scale=columns?1.45:isActivity(story.arena)?1:story.lanes.length===2?1.10:.93;
+   const figure=new CharacterRig('#f4f2e9',story.characterDesign,story.toolStyle);figure.group.scale.setScalar(scale);scene.add(figure.group);
    const row:WorldLane={figure,floor,baseX,scale,planks:[],lastHit:0,lastStep:0,lastSand:-10,lastEvent:-1,lastDrop:false,rootX:baseX,rootY:floor};this.lanes.push(row);
    if(columns){
-    if(story.arena==='pullups'){this.box(baseX,1,0,2.65,.055,.075,metal);this.box(baseX-1.3,-1.9,-.1,.05,5.8,.07,metal);this.box(baseX+1.3,-1.9,-.1,.05,5.8,.07,metal);}
+    if(activityColumns(story.arena)){this.box(baseX,floor-.08,-.3,2.8,.13,2.5,earth);}
+    else if(story.arena==='pullups'){this.box(baseX,1,0,2.65,.055,.075,metal);this.box(baseX-1.3,-1.9,-.1,.05,5.8,.07,metal);this.box(baseX+1.3,-1.9,-.1,.05,5.8,.07,metal);}
     else{this.box(baseX,-1.75,-.3,2.25,6.1,.25,earth);const rope=new T.Mesh(new T.CylinderGeometry(.035,.035,6.2,12),this.mat('climbing-rope','#bd9b68',.95));rope.position.set(baseX,-1.8,.25);scene.add(rope);for(let j=0;j<9;j++){const hold=new T.Mesh(new T.DodecahedronGeometry(.10),this.mat('hold','#ada797',.8));hold.position.set(baseX+(j%2?-.35:.35),-4.4+j*.59,.3);scene.add(hold);}if(story.props?.includes('flag'))this.flag(baseX,1.3,accents[story.accent]);}
     this.box(baseX,floor-.08,-.3,2.8,.13,2.5,earth);this.lamp(baseX-1.1,.2,-1.3,i);
    }else{
@@ -59,7 +62,8 @@ export class WorldStage{
      }
      if(story.props?.includes('flag'))this.flag(3.8,floor+.05,accents[story.accent]);
     }else{
-     if(story.arena==='dunes'){const s=new T.Shape();s.moveTo(-4.25,floor-.24);for(let j=0;j<=64;j++){const x=-4.25+j/64*8.5;s.lineTo(x,floor+groundHeight('dunes',x,story.layout?.terrainRelief));}s.lineTo(4.25,floor-.3);s.closePath();const terrain=new T.Mesh(new T.ExtrudeGeometry(s,{depth:1.5,bevelEnabled:false}),earth);terrain.position.z=-1.1;scene.add(terrain);}
+     if(story.arena==='rowing'){this.box(-4.0,floor-.1,-.2,.5,.2,1.5,earth);this.box(4.0,floor-.1,-.2,.5,.2,1.5,earth);}
+     else if(story.arena==='dunes'){const s=new T.Shape();s.moveTo(-4.25,floor-.24);for(let j=0;j<=64;j++){const x=-4.25+j/64*8.5;s.lineTo(x,floor+groundHeight('dunes',x,story.layout?.terrainRelief));}s.lineTo(4.25,floor-.3);s.closePath();const terrain=new T.Mesh(new T.ExtrudeGeometry(s,{depth:1.5,bevelEnabled:false}),earth);terrain.position.z=-1.1;scene.add(terrain);}
      else{this.box(0,floor-.06,-.1,8.5,.12,1.7,earth);for(let j=0;j<13;j++)this.box(-4+j*.65,floor+.006,.6,.27,.01,.02,this.mat('line','#797b70',.9));}
      if(story.props?.includes('flag'))this.flag(3.8,floor+.08,accents[story.accent]);
     }
@@ -69,6 +73,7 @@ export class WorldStage{
     if(['delivery','sprint','dunes'].includes(story.arena))this.door(3.65,floor);
     this.architecture(floor,i);
    }
+   if(isActivity(story.arena)){row.activity=new ActivityProps(story.arena);row.activity.group.scale.setScalar(scale);row.activity.group.position.set(story.arena==='balancebeam'?0:columns?baseX:0,floor,.35);scene.add(row.activity.group);if(story.arena==='rowing')row.liquid=new LiquidSurface(scene,floor-.08);}
   });
   this.lanes.forEach((lane,i)=>{if(this.world==='volcano'||story.props?.some(p=>p==='campfire'||p==='torch')||story.events?.some(e=>e.lane===i&&['ignite','extinguish'].includes(e.kind))){const x=columns?lane.baseX+.9:-3.8;this.practicals.fire(i,x,lane.floor,.3);this.box(x,lane.floor+.025,.05,.45,.06,.24,wood);}});
   this.weather=new WeatherEffects(scene,story,this.rng);
@@ -117,7 +122,7 @@ export class WorldStage{
  update(t:number,emit:boolean,onImpact?:(lane:number,strength:number)=>void){
   if(t<this.lastT){this.particles.clear();this.usedEvents.clear();for(const l of this.lanes){l.lastHit=0;l.lastStep=0;l.lastSand=-10;l.lastDrop=false;}}this.lastT=t;
   const safeCues=this.story.motionCues?.filter(c=>['walk','jog','sprint','crouch','jump','getup','carry','dodge','hit'].includes(c.motion));
-  const story=this.story,columns=['pullups','climb'].includes(story.arena);
+  const story=this.story,columns=['pullups','climb'].includes(story.arena)||activityColumns(story.arena);
   this.lanes.forEach((lane,i)=>{
    const config=story.lanes[i],state=laneState(config,t,story.duration),stroke=miningStroke(state.cycle),event=actorEvent(story,i,t),quit=quitBlend(config,t,story.duration);let x=lane.baseX,y=lane.floor,rest=state.restAmount;
    let progress=clamp(state.progress);
@@ -133,8 +138,10 @@ export class WorldStage{
    }else if(story.arena==='pullups'){
     const hang=1-1.98*lane.scale,age=Math.max(0,t-(story.duration-3)*config.quitAt);rest=state.restAmount;y=quit>0?Math.max(lane.floor,hang-.5*9.8*age*age):hang;
    }else if(story.arena==='climb'){y=lane.floor+progress*3.8;}
-   else if(story.arena==='practice'){x=0;}
+   else if(story.arena==='practice'||isActivity(story.arena)){x=columns?lane.baseX:0;}
    else{x=-3.05+progress*(['cart','boulder'].includes(story.arena)?5.3:6.35);y+=groundHeight(story.arena,x,story.layout?.terrainRelief);if(story.arena==='lava')y+=Math.max(0,Math.sin(state.phase))*0.12;}
+   const activity=isActivity(story.arena)?activityFrame(story.arena,state.cycle,progress,t,story.challenge||defaultChallenge):undefined;
+   if(activity){x=story.arena==='balancebeam'||story.arena==='rowing'?-2.9+activity.travel:x;y+=activity.rise*lane.scale;if(lane.activity){if(story.arena==='rowing')lane.activity.group.position.x=x;lane.activity.update(activity);}}
    lane.rootX=x;lane.rootY=y;lane.figure.group.position.set(x,y,.35);
    const walkingAway=story.arena==='mining'&&quit>.5;
    const cue=['mining','pullups','climb','cart','boulder'].includes(story.arena)?undefined:safeCues?.find(c=>c.lane===i&&t>=c.at&&t<c.at+c.duration);
@@ -144,10 +151,15 @@ export class WorldStage{
    const actionPose=cue?this.motions?.sample(cue.motion,(t-cue.at)/cue.duration,columns||['wave','balance','laugh'].includes(cue.motion),false):undefined;
    const weight=cue?smooth((t-cue.at)/.18)*smooth((cue.at+cue.duration-t)/.18):0;
    let motionPose=blendMotion(basePose,actionPose,weight);
-   if(story.arena==='practice'&&config.captureId)motionPose=blendMotion(this.motions?.sampleCapture(config.captureId,state.cycle/Math.max(.4,config.cadence)),groundedRecovery(t,Math.max(quit,rest),true),Math.max(quit,rest));
+   if(activity)motionPose=activity.pose;
+   if(activity){/* Pose and prop contacts share one phase, including recovery pauses. */}
+   else if(story.arena==='practice'&&config.captureId)motionPose=blendMotion(this.motions?.sampleCapture(config.captureId,state.cycle/Math.max(.4,config.cadence)),groundedRecovery(t,Math.max(quit,rest),true),Math.max(quit,rest));
    else if(story.arena==='pullups')motionPose=pullupPose(state.cycle,rest,quit,t);
    else if(story.arena==='climb')motionPose=climbingPose((y-lane.floor)/lane.scale,t,Math.max(quit,rest));
    else if(!walkingAway&&(quit>.01||rest>.01))motionPose=groundedRecovery(t,Math.max(quit,rest));
+   if(activity&&state.active&&['deadlift','jumprope'].includes(story.arena)){const contact=Math.floor(activity.cycle-(story.arena==='jumprope'?.25:0));if(contact>lane.lastHit){if(emit)onImpact?.(i,.22);lane.lastHit=contact;}}
+   if(activity&&state.active&&story.arena==='kick'){const hit=Math.floor(activity.cycle-.25)+1;if(hit>lane.lastHit){if(emit)onImpact?.(i,.4);lane.lastHit=hit;}}
+   if(activity&&story.arena==='rowing'&&state.active){const stroke=Math.floor(activity.cycle);if(stroke>lane.lastStep){lane.liquid?.splash(x,t);if(emit)onImpact?.(i,.2);lane.lastStep=stroke;}}
    lane.object?.update(t,x,y,progress,state.cycle,Math.max(quit,rest));
    const acting=actingAt(story.actingCues,i,t,event.injury>.1||event.fall>.1?'surprise':quit>.1?'sad':rest>.1?'relief':state.fatigue<.65?'strain':'focus');
    lane.figure.pose({mood:acting.mood,gazeX:acting.gazeX,gazeY:acting.gazeY,faceOffset:i*.731,motionPose,arena:walkingAway?'sprint':story.arena,cycle:walkingAway?-t*.65:state.cycle,rest:walkingAway?0:rest,quit:walkingAway?0:quit,fall:event.fall,injury:event.injury,t,fatigue:state.fatigue,footHeight:offset=>groundHeight(story.arena,x+offset*lane.scale,story.layout?.terrainRelief)-groundHeight(story.arena,x,story.layout?.terrainRelief)});
@@ -155,7 +167,7 @@ export class WorldStage{
    if(quit>.15&&story.arena==='mining'){
     if(!lane.dropped){lane.dropped=lane.figure.tool.clone(true);this.scene.add(lane.dropped);}const age=Math.max(0,t-((story.duration-3)*config.quitAt));lane.dropped.visible=true;lane.dropped.position.set(lane.wall!.front-.25,lane.floor+Math.max(.035,.95-age*age*2.5),.5);lane.dropped.rotation.z=mix(-.7,-Math.PI/2,smooth(age/.7));lane.dropped.scale.setScalar(lane.scale);
    }else if(lane.dropped)lane.dropped.visible=false;
-   const step=Math.floor(state.cycle*2);if(step>lane.lastStep&&state.active&&!columns&&story.arena!=='mining'&&story.arena!=='practice'&&!(cue&&!['walk','jog','sprint','carry','climb','jump','dodge'].includes(cue.motion))){
+   const step=Math.floor(state.cycle*2);if(step>lane.lastStep&&state.active&&!columns&&!isActivity(story.arena)&&story.arena!=='mining'&&story.arena!=='practice'&&!(cue&&!['walk','jog','sprint','carry','climb','jump','dodge'].includes(cue.motion))){
     const kind:BurstKind=story.arena==='river'||story.arena==='bridge'?'water':story.arena==='lava'?'ember':this.surface==='sand'?'sand':'dust';this.particles.emit(kind,x,y+.03,.4,lane.floor-.07,t,story.seed+step*97+i,.32);lane.liquid?.splash(x,t);if(emit)onImpact?.(i,.35);lane.lastStep=step;
    }
    lane.liquid?.update(t);
@@ -165,5 +177,5 @@ export class WorldStage{
   this.weather.update(t);this.seas.forEach(sea=>sea.update(t));this.particles.update(t);this.practicals.update(t);
  }
  focusPoint(index:number){const lane=this.lanes[index];return lane?new T.Vector3(lane.rootX+(this.story.arena==='mining'?.4:0),lane.rootY+.85*lane.scale,0):new T.Vector3(0,0,0);}
- dispose(){this.weather.dispose();this.lanes.forEach(l=>l.object?.dispose());this.practicals.dispose();this.particles.dispose();this.ownedTextures.forEach(t=>t.dispose());this.environment?.dispose();for(const model of this.loadedModels)model.traverse(o=>{const m=(o as T.Mesh).material;if(m)(Array.isArray(m)?m:[m]).forEach(mat=>{for(const value of Object.values(mat))if(value instanceof T.Texture)value.dispose();});});}
+ dispose(){this.weather.dispose();this.lanes.forEach(l=>{l.object?.dispose();l.activity?.dispose();});this.practicals.dispose();this.particles.dispose();this.ownedTextures.forEach(t=>t.dispose());this.environment?.dispose();for(const model of this.loadedModels)model.traverse(o=>{const m=(o as T.Mesh).material;if(m)(Array.isArray(m)?m:[m]).forEach(mat=>{for(const value of Object.values(mat))if(value instanceof T.Texture)value.dispose();});});}
 }

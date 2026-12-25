@@ -1,0 +1,49 @@
+{
+  "id": "kenney-impact-impact-glass-heavy-001",
+  "title": "Impact Glass Heavy 001",
+  "kind": "sfx",
+  "category": "impact",
+  "tags": [
+    "contact",
+    "glass",
+    "heavy",
+    "material",
+    "碰撞"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-impact",
+  "source_url": "https://kenney.nl/assets/impact-sounds",
+  "path": "audio/kenney-impact/impactGlass_heavy_001.ogg",
+  "sha256": "58686e0e562612cc566791844a10e269f8d1921f4766c14ba43976fd0a429f4e",
+  "original_sha256": "58686e0e562612cc566791844a10e269f8d1921f4766c14ba43976fd0a429f4e",
+  "original_filename": "impactGlass_heavy_001.ogg",
+  "canonical_pcm_sha256": "0703db6120cf21a88e934e98be40ddb3d811030468e360b80ff9c663319c4c4d",
+  "duration": 0.429002,
+  "sample_rate": 44100,
+  "channels": 2,
+  "bytes": 8946,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-impact/original-license-1.txt",
+      "evidence/kenney-impact/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Impact Sounds — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": 2.06,
+    "rms_dbfs": -22.26,
+    "near_full_scale_samples": 32
+  },
+  "roles": [],
+  "style_hints": []
+}

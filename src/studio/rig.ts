@@ -12,14 +12,14 @@ export class CharacterRig{
  readonly group=new T.Group();readonly tool=new T.Group();readonly toolTip=new T.Vector3();
  private skin?:T.Group;private skinModel?:T.Object3D;private skinMixer?:T.AnimationMixer;private skinActions=new Map<string,T.AnimationAction>();private skinClip='';private skinPelvis?:T.Object3D;private skinFeet:T.Object3D[]=[];private limbs:T.InstancedMesh;private joints:T.InstancedMesh;private transform=new T.Object3D();private head:T.Mesh;private wristMark:T.Mesh;private white:T.MeshBasicMaterial;
  private face?:DirectorFace;private shirt?:T.Mesh;private shoes?:T.InstancedMesh;
- constructor(color='#f4f2e9',readonly design:{style:'studio'|'line';shirt:string}={style:'studio',shirt:'#648b96'}){
+ constructor(color='#f4f2e9',readonly design:{style:'studio'|'line';shirt:string}={style:'studio',shirt:'#648b96'},toolStyle:'pickaxe'|'hammer'='pickaxe'){
   this.white=new T.MeshBasicMaterial({color:new T.Color(color).multiplyScalar(1.6),toneMapped:false});
   this.limbs=new T.InstancedMesh(tube,this.white,15);this.joints=new T.InstancedMesh(ball,this.white,15);this.limbs.instanceMatrix.setUsage(T.DynamicDrawUsage);this.joints.instanceMatrix.setUsage(T.DynamicDrawUsage);this.limbs.frustumCulled=this.joints.frustumCulled=false;this.group.add(this.limbs,this.joints);
   this.head=new T.Mesh(ball,this.white);this.head.scale.setScalar(.145);this.group.add(this.head);
   if(design.style==='studio'){this.face=new DirectorFace();this.head.add(this.face.group);this.head.scale.setScalar(.18);this.shirt=new T.Mesh(ball,new T.MeshStandardMaterial({color:design.shirt,roughness:.92}));this.group.add(this.shirt);this.shoes=new T.InstancedMesh(ball,this.white,2);this.shoes.frustumCulled=false;this.group.add(this.shoes);}
   const handle=new T.Mesh(new T.CylinderGeometry(.021,.026,.92,10),new T.MeshStandardMaterial({color:'#8c6240',roughness:.8}));handle.position.y=.12;this.tool.add(handle);
   const headPath=new T.CatmullRomCurve3([new T.Vector3(-.38,.49,0),new T.Vector3(-.22,.58,0),new T.Vector3(0,.61,0),new T.Vector3(.2,.56,0),new T.Vector3(.38,.42,0)]);
-  const pickHead=new T.Mesh(new T.TubeGeometry(headPath,18,.023,8,false),new T.MeshStandardMaterial({color:'#d3dce0',metalness:.9,roughness:.27}));this.tool.add(pickHead);this.group.add(this.tool);
+  const pickHead=new T.Mesh(toolStyle==='hammer'?new T.BoxGeometry(.58,.18,.18):new T.TubeGeometry(headPath,18,.023,8,false),new T.MeshStandardMaterial({color:'#d3dce0',metalness:.9,roughness:.27}));if(toolStyle==='hammer')pickHead.position.y=.53;this.tool.add(pickHead);this.group.add(this.tool);
   this.wristMark=new T.Mesh(ball,new T.MeshBasicMaterial({color:'#ad2834',transparent:true,opacity:0,depthWrite:false}));this.wristMark.scale.set(.06,.035,.045);this.group.add(this.wristMark);
  }
  setSkin(prototype:T.Object3D,clips:T.AnimationClip[]){
@@ -56,15 +56,15 @@ export class CharacterRig{
   this.head.position.fromArray(points[2]);this.limbs.instanceMatrix.needsUpdate=true;this.joints.instanceMatrix.needsUpdate=true;
  }
  private bone(i:number,a:V2,b:V2,r=.036,z=0){const m=this.transform;a3.set(a[0],a[1],z);b3.set(b[0],b[1],z);direction.subVectors(b3,a3);const length=direction.length();m.position.copy(a3).add(b3).multiplyScalar(.5);m.quaternion.setFromUnitVectors(axis,direction.multiplyScalar(1/Math.max(.0001,length)));m.scale.set(r,length,r);m.updateMatrix();this.limbs.setMatrixAt(i,m.matrix);m.position.copy(a3);m.quaternion.identity();m.scale.setScalar(.039);m.updateMatrix();this.joints.setMatrixAt(i,m.matrix);}
- private dress(hip:number[],neck:number[],feet:number[][],t:number,phase:number){
+ private dress(hip:number[],neck:number[],feet:number[][],t:number,phase:number,rollFeet=true){
   if(!this.shirt||!this.shoes)return;this.shirt.visible=this.shoes.visible=true;
   a3.fromArray([hip[0],hip[1],hip[2]||0]);b3.fromArray([neck[0],neck[1],neck[2]||0]);direction.subVectors(b3,a3);this.shirt.position.copy(a3).lerp(b3,.53);this.shirt.quaternion.setFromUnitVectors(axis,direction.clone().normalize());this.shirt.scale.set(.105,direction.length()*.43,.08);
-  feet.forEach((p,i)=>{const m=this.transform;m.position.set(p[0]+.025,p[1]+.012,p[2]||0);m.rotation.set(0,0,rollingFoot(phase*.64,i===1).angle);m.scale.set(.09,.026,.045);m.updateMatrix();this.shoes!.setMatrixAt(i,m.matrix);});this.shoes.instanceMatrix.needsUpdate=true;
+  feet.forEach((p,i)=>{const m=this.transform;m.position.set(p[0]+.025,p[1]+.012,p[2]||0);m.rotation.set(0,0,rollFeet?rollingFoot(phase*.64,i===1).angle:0);m.scale.set(.09,.026,.045);m.updateMatrix();this.shoes!.setMatrixAt(i,m.matrix);});this.shoes.instanceMatrix.needsUpdate=true;
  }
  pose(o:PoseOptions){
   const mood=o.mood||(o.injury>.1||o.fall>.1?'surprise':o.quit>.1?'sad':o.rest>.1?'relief':o.fatigue<.65?'strain':'focus');this.face?.update(o.t,mood,o.gazeX??.55,o.gazeY??0,1,o.faceOffset||0);
 
-  if(o.motionPose&&(o.arena==='pullups'||o.arena==='climb'||o.fall<.01&&o.injury<.01)){this.importedPose(o.motionPose);const p=o.motionPose.points;if(this.design.style==='studio')this.dress(p[0],p[1],[p[11],p[14]],o.t,o.cycle);(this.wristMark.material as T.MeshBasicMaterial).opacity=o.injury*.85;return;}
+  if(o.motionPose&&(o.arena==='pullups'||o.arena==='climb'||o.fall<.01&&o.injury<.01)){this.importedPose(o.motionPose);const p=o.motionPose.points;if(this.design.style==='studio')this.dress(p[0],p[1],[p[11],p[14]],o.t,o.cycle,o.motionPose.clip!=='activity-contact');(this.wristMark.material as T.MeshBasicMaterial).opacity=o.injury*.85;return;}
   if(this.skin)this.skin.visible=false;this.limbs.visible=this.joints.visible=this.head.visible=true;
   this.limbs.count=this.joints.count=10;
   const phase=((o.cycle%1)+1)%1,strike=miningStroke(o.cycle);let hip:V2=[0,.77],neck:V2=[.04,1.36],head:V2=[.06,1.58],left:V2=[-.2,1.02],right:V2=[.28,1.05],lf:V2=[-.28,0],rf:V2=[.28,0];

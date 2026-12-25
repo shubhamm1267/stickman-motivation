@@ -135,3 +135,7 @@ Motion repositories, licences, six additional CMU actions, timed weather, rebuil
 Finish flags are opt-in through the story props; arenas do not add them automatically.
 
 Audio preparation runs while the scene is hidden. Reference music skips only its quiet leading edge (at most 0.5 seconds), and music plus animation share a scheduled start. Live capture requests a frame after drawing completes, with automatic capture as a compatibility fallback. The finished-video preview preloads media and uses frame zero as its poster. `node scripts/playback-check.mjs` checks six seconds of actual browser playback, audio onset and rebuffering; `python tools/check_av_start.py exports/ID.mp4` checks encoded timing and foreground motion.
+# Expanded activity support
+
+Automatic generation supports 27 task families, including the new contact-based exercise, boat, bicycle, climbing-wall and balance tasks. See [ACTIVITY-EXPANSION.md](ACTIVITY-EXPANSION.md) for the exact list, physical parameters and limits. Downloaded assets do not automatically add new actions.
+

@@ -6,12 +6,12 @@ export const audioCatalog=JSON.parse(readFileSync(new URL('./director-audio-cata
 const commit='fe587eb7ffb79d36af65e1d264fb1878eefe3f0a';
 const categories={impact:['impact','stone-foley','wood-foley','metal-foley'],splash:['water-splash'],whoosh:['air-movement','blade-action'],chime:['ui-feedback'],click:['switch-foley','ui-feedback'],creak:['door-wood','wood-foley'],fire:['fire']};
 export function chooseDirectorSample(kind,arena,seed=0,material='rock'){
- const allowed=kind==='impact'&&['river','bridge'].includes(arena)?['water-splash']:kind==='impact'&&arena==='delivery'?['footstep']:categories[kind];
+ const allowed=kind==='impact'&&['river','bridge','rowing'].includes(arena)?['water-splash']:kind==='impact'&&arena==='delivery'?['footstep']:categories[kind];
  if(!allowed)return;
  let pool=audioCatalog.filter(s=>allowed.includes(s.category)&&s.duration<=3.5&&s.bytes<=2e6);
  const keyword=({chime:'confirmation',click:'click',creak:'creak'})[kind];
  if(keyword){const matching=pool.filter(s=>(s.id+' '+s.tags.join(' ')).includes(keyword));if(matching.length)pool=matching;}
- if(kind==='impact'&&!['river','bridge','delivery'].includes(arena)){const category=['sprint','dunes'].includes(arena)?'footstep':arena==='cart'?'wood-foley':arena==='pullups'?'metal-foley':['boulder','mining'].includes(arena)?'stone-foley':undefined;const specific=audioCatalog.filter(s=>s.category===category&&s.duration<=2&&s.bytes<=2e6);if(specific.length)pool=specific;}
+ if(kind==='impact'&&!['river','bridge','delivery','rowing'].includes(arena)){const category=['sprint','dunes','dance','jumprope','balancebeam','stepups'].includes(arena)?'footstep':arena==='kick'?'cloth-leather':arena==='cart'?'wood-foley':['pullups','dips','hang','deadlift','overheadpress','cycling'].includes(arena)?'metal-foley':['boulder','mining'].includes(arena)?'stone-foley':undefined;const specific=audioCatalog.filter(s=>s.category===category&&s.duration<=2&&s.bytes<=2e6);if(specific.length)pool=specific;}
  if(!pool.length)return;return pool[Math.abs(Math.floor(seed))%pool.length];
 }
 async function cacheSample(sample){
