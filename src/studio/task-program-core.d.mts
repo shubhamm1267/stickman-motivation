@@ -1,0 +1,11 @@
+export interface ProgramObject{id:string;shape:'crate'|'barrel'|'stone'|'parcel'|'beam'|'marker';x:number;y:number;width:number;height:number;depth:number}
+export interface ProgramStep{kind:'walk'|'lift'|'carry'|'place'|'push'|'pull'|'wait';duration:number;object?:string;toX?:number}
+export interface TaskProgram{version:1;id?:number;startX:number;facing:1|-1;objects:ProgramObject[];steps:ProgramStep[]}
+export interface ProgramFrame{rootX:number;facing:number;objects:Record<string,ProgramObject>;held:string|null;mode:string;bend:number;phase:number;stepIndex:number;distance:number;grip:{x:number;y:number;depth:number;weight?:number}|null;complete:boolean}
+export const PROGRAM_COUNT:number;
+export const programWorlds:string[];
+export function programDuration(program:TaskProgram):number;
+export function programState(program:TaskProgram,time:number):ProgramFrame;
+export function validateProgram(program:TaskProgram,duration?:number):string[];
+export function programRecipe(id:number):{world:string;material:string;program:TaskProgram};
+export function programSignature(program:TaskProgram):string;

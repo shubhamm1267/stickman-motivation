@@ -139,3 +139,5 @@ Audio preparation runs while the scene is hidden. Reference music skips only its
 
 Automatic generation supports 27 task families, including the new contact-based exercise, boat, bicycle, climbing-wall and balance tasks. See [ACTIVITY-EXPANSION.md](ACTIVITY-EXPANSION.md) for the exact list, physical parameters and limits. Downloaded assets do not automatically add new actions.
 
+
+The Generate Video flow alternates existing arenas with [composable task programs](TASK-PROGRAMS.md): 50,000 physically distinct configurations built from seven supported commands. This count is configurations, not movement families or unlimited capabilities.

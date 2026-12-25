@@ -1,0 +1,49 @@
+{
+  "id": "kenney-impact-impact-wood-light-001",
+  "title": "Impact Wood Light 001",
+  "kind": "sfx",
+  "category": "impact",
+  "tags": [
+    "contact",
+    "light",
+    "material",
+    "wood",
+    "碰撞"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-impact",
+  "source_url": "https://kenney.nl/assets/impact-sounds",
+  "path": "audio/kenney-impact/impactWood_light_001.ogg",
+  "sha256": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f",
+  "original_sha256": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f",
+  "original_filename": "impactWood_light_001.ogg",
+  "canonical_pcm_sha256": "1f6d327375f13b8647cb4320fd88a6253e068c839da2560a3f63cc6e8e162864",
+  "duration": 0.265601,
+  "sample_rate": 44100,
+  "channels": 2,
+  "bytes": 6373,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-impact/original-license-1.txt",
+      "evidence/kenney-impact/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Impact Sounds — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": 2.08,
+    "rms_dbfs": -21,
+    "near_full_scale_samples": 30
+  },
+  "roles": [],
+  "style_hints": []
+}

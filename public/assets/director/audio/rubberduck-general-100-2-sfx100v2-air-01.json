@@ -1,0 +1,45 @@
+{
+  "id": "rubberduck-general-100-2-sfx100v2-air-01",
+  "title": "sfx100v2 air 01",
+  "kind": "sfx",
+  "category": "air-movement",
+  "tags": [
+    "air-movement",
+    "one-shot"
+  ],
+  "author": "rubberduck",
+  "source_id": "rubberduck-general-100-2",
+  "source_url": "https://opengameart.org/content/100-cc0-sfx-2",
+  "original_filename": "sfx100v2_air_01.ogg",
+  "original_sha256": "bb292a9fc082557e65199d01abe124459d910519b39c913ecb6c6f2207576d6f",
+  "sha256": "bb292a9fc082557e65199d01abe124459d910519b39c913ecb6c6f2207576d6f",
+  "canonical_pcm_sha256": "9721695a54db9476b5a9c9a91ce15b504adcf188a76a8e9b20b772db457c69fe",
+  "duration": 2.637583,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 35391,
+  "path": "audio/rubberduck-general-100-2/sfx100v2_air_01.ogg",
+  "roles": [],
+  "loopable_from_source": false,
+  "source_role": "one-shot",
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass"
+  },
+  "review_note": "Source-description and source-filename category only; no invented detailed action labels. Level and timing must be auditioned in the destination shot.",
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/rubberduck-general-100-2/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "100 CC0 SFX #2 - rubberduck (https://opengameart.org/content/100-cc0-sfx-2), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "style_hints": []
+}

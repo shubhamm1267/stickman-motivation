@@ -73,7 +73,7 @@ export class StudioEngine{
   const rect=columns?{x:(shot.focus/this.story.lanes.length)*w,y:h*.30,width:w/this.story.lanes.length,height:h*.51}:{x:0,y:Math.max(h*.18,this.project(0,lane.floor+2.04,0).y/1920*h),width:w,height:0};
   if(!columns)rect.height=Math.min(h*.84,this.project(0,lane.floor-.08,0).y/1920*h)-rect.y;
   if(rect.height<=0)return;
-  const bounds=lane.figure.worldBounds();if(lane.object){lane.object.group.traverse(o=>{if((o as T.InstancedMesh).isInstancedMesh)(o as T.InstancedMesh).computeBoundingBox();});bounds.union(new T.Box3().setFromObject(lane.object.group));}if(lane.activity)bounds.union(new T.Box3().setFromObject(lane.activity.group));if(bounds.isEmpty())return;
+  const bounds=lane.figure.worldBounds();if(lane.object){lane.object.group.traverse(o=>{if((o as T.InstancedMesh).isInstancedMesh)(o as T.InstancedMesh).computeBoundingBox();});bounds.union(new T.Box3().setFromObject(lane.object.group));}if(lane.program)bounds.union(new T.Box3().setFromObject(lane.program.group));if(lane.activity)bounds.union(new T.Box3().setFromObject(lane.activity.group));if(bounds.isEmpty())return;
   const projected=[];for(const x of [bounds.min.x,bounds.max.x])for(const y of [bounds.min.y,bounds.max.y])for(const z of [bounds.min.z,bounds.max.z]){const p=this.project(x,y,z);projected.push({x:p.x/1080*w,y:p.y/1920*h});}
   const xs=projected.map(p=>p.x),ys=projected.map(p=>p.y),subject={x:Math.min(...xs),y:Math.min(...ys),width:Math.max(...xs)-Math.min(...xs),height:Math.max(...ys)-Math.min(...ys)};
   const zoom=mix(1,Math.min(shot.zoom,columns?1.65:1.12),shot.weight),point=this.stage.focusPoint(shot.focus),focus=this.project(point.x,point.y,point.z);

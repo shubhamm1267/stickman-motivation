@@ -13,7 +13,7 @@ type P=[number,number,number];
 const vec=(x:number,y:number,z=0):P=>[x,y,z];
 
 /** Pelvis/shoulder offsets follow the torso, and all four limbs use the same IK solver. */
-function skeleton(hip:P,neck:P,hands:P[],feet:P[],front=false):MotionPose{
+export function contactSkeleton(hip:P,neck:P,hands:P[],feet:P[],front=false):MotionPose{
  const length=Math.hypot(neck[0]-hip[0],neck[1]-hip[1])||1;
  const side:P=front?vec((neck[1]-hip[1])/length,-(neck[0]-hip[0])/length):vec(0,0,1);
  const offset=(p:P,s:number):P=>p.map((v,i)=>v+side[i]*s) as P;
@@ -76,5 +76,5 @@ export function activityFrame(activity:Activity,cycle:number,progress:number,t:n
   hip=vec(.12*phase,.80+.20*phase);neck=vec(hip[0]+.04,hip[1]+.578);
   feet[0]=vec(.35,.20,-.07);feet[1]=vec(-.21+.48*phase,.20*phase,.07);hands=[vec(.16,1.04,-.14),vec(.28,1.05,.14)];
  }
- return{pose:skeleton(hip,neck,hands,feet,front),cycle:c,travel,rise,impact,ropeAngle:c*Math.PI*2};
+ return{pose:contactSkeleton(hip,neck,hands,feet,front),cycle:c,travel,rise,impact,ropeAngle:c*Math.PI*2};
 }

@@ -1,0 +1,49 @@
+{
+  "id": "kenney-impact-impact-plate-light-004",
+  "title": "Impact Plate Light 004",
+  "kind": "sfx",
+  "category": "impact",
+  "tags": [
+    "contact",
+    "light",
+    "material",
+    "plate",
+    "碰撞"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-impact",
+  "source_url": "https://kenney.nl/assets/impact-sounds",
+  "path": "audio/kenney-impact/impactPlate_light_004.ogg",
+  "sha256": "9cb33b0c0cce948313f078b60769d2f8e4075472494fc8f8129aa4a23c951897",
+  "original_sha256": "9cb33b0c0cce948313f078b60769d2f8e4075472494fc8f8129aa4a23c951897",
+  "original_filename": "impactPlate_light_004.ogg",
+  "canonical_pcm_sha256": "46014cbeea3cd543ab007c4da2c18f42c881396c8393df128b65937a54471d13",
+  "duration": 0.656599,
+  "sample_rate": 44100,
+  "channels": 2,
+  "bytes": 11928,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-impact/original-license-1.txt",
+      "evidence/kenney-impact/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Impact Sounds — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": 2.15,
+    "rms_dbfs": -23.32,
+    "near_full_scale_samples": 15
+  },
+  "roles": [],
+  "style_hints": []
+}

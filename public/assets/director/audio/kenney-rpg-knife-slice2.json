@@ -1,0 +1,48 @@
+{
+  "id": "kenney-rpg-knife-slice2",
+  "title": "Knife Slice2",
+  "kind": "sfx",
+  "category": "blade-action",
+  "tags": [
+    "action",
+    "blade",
+    "刀",
+    "切割"
+  ],
+  "author": "Kenney",
+  "source_id": "kenney-rpg",
+  "source_url": "https://kenney.nl/assets/rpg-audio",
+  "path": "audio/kenney-rpg/knifeSlice2.ogg",
+  "sha256": "6c2064d0ef988d1ec3d56868e823ea8823a5cac00f2742560052633529407def",
+  "original_sha256": "6c2064d0ef988d1ec3d56868e823ea8823a5cac00f2742560052633529407def",
+  "original_filename": "knifeSlice2.ogg",
+  "canonical_pcm_sha256": "a7ea16bb2cf3ac63fc7703f9dba6b76d2a69b9f5d49a42b77769531003fcbe72",
+  "duration": 0.568792,
+  "sample_rate": 48000,
+  "channels": 2,
+  "bytes": 15099,
+  "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+      "licenses/CC0-1.0-legalcode.html.txt",
+      "evidence/kenney-rpg/original-license-1.txt",
+      "evidence/kenney-rpg/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "RPG Audio — Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+  },
+  "modifications": [],
+  "verified_at": "2026-11-14",
+  "qa": {
+    "decode": "pass",
+    "peak_dbfs": 3.38,
+    "rms_dbfs": -16.55,
+    "near_full_scale_samples": 32
+  },
+  "roles": [],
+  "style_hints": []
+}
