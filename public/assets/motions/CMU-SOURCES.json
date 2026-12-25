@@ -1,0 +1,143 @@
+{
+  "credit": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+  "clips": [
+    {
+      "name": "wave",
+      "id": "13_26",
+      "duration": 5.5,
+      "frames": 331,
+      "sourceRate": 120.0004765410274,
+      "skippedTPose": true,
+      "trim": [
+        5,
+        10.5
+      ],
+      "rootTravel": [
+        0.4204,
+        0.0043999999999999595,
+        -0.22560000000000002
+      ],
+      "pelvisRange": [
+        0.9989999999999999,
+        1.032
+      ],
+      "sha256": "73ac49cfdb65ac0c85a4a931c2c408720ec7e125f2753a68d64e5f0322c3cab4",
+      "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/013/13_26.bvh"
+    },
+    {
+      "name": "balance",
+      "id": "49_18",
+      "duration": 5.5,
+      "frames": 331,
+      "sourceRate": 120.0004765410274,
+      "skippedTPose": true,
+      "trim": [
+        2.2,
+        7.7
+      ],
+      "rootTravel": [
+        0.01629999999999998,
+        0.017699999999999827,
+        -0.020100000000000007
+      ],
+      "pelvisRange": [
+        0.9848,
+        1.0206000000000002
+      ],
+      "sha256": "3c5a6c300713f8e712ed47978ee3058e3867e9be6bf5518a6a598e4244d9b484",
+      "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/049/49_18.bvh"
+    },
+    {
+      "name": "lift",
+      "id": "02_06",
+      "duration": 5.5,
+      "frames": 331,
+      "sourceRate": 120.0004765410274,
+      "skippedTPose": true,
+      "trim": [
+        7.5,
+        13
+      ],
+      "rootTravel": [
+        0.020199999999999996,
+        0.007100000000000106,
+        -0.0412
+      ],
+      "pelvisRange": [
+        0.6038,
+        1.0312999999999999
+      ],
+      "sha256": "8aa5a8a583aeb20f0e66d4985f04b93becfb9af7eac534b20e62934911bf68bc",
+      "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/002/02_06.bvh"
+    },
+    {
+      "name": "punch",
+      "id": "02_05",
+      "duration": 5.5,
+      "frames": 331,
+      "sourceRate": 120.0004765410274,
+      "skippedTPose": true,
+      "trim": [
+        9,
+        14.5
+      ],
+      "rootTravel": [
+        -0.06659999999999999,
+        0.024799999999999933,
+        -0.11140000000000001
+      ],
+      "pelvisRange": [
+        0.8345,
+        1.0235
+      ],
+      "sha256": "19e935a336e06981c1680b79c7db7cd9b2c95ff404696f6742181b9e4da39057",
+      "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/002/02_05.bvh"
+    },
+    {
+      "name": "kick",
+      "id": "10_01",
+      "duration": 4,
+      "frames": 241,
+      "sourceRate": 120.0004765410274,
+      "skippedTPose": true,
+      "trim": [
+        2.4,
+        6.4
+      ],
+      "rootTravel": [
+        -0.5946,
+        -0.01629999999999998,
+        1.4585
+      ],
+      "pelvisRange": [
+        0.8450000000000001,
+        1.0126
+      ],
+      "sha256": "eae9408ca4e979439700a537ab488e95dfef6b9804936af792c6daafd1ad497d",
+      "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/010/10_01.bvh"
+    },
+    {
+      "name": "laugh",
+      "id": "13_14",
+      "duration": 5.5,
+      "frames": 331,
+      "sourceRate": 120.0004765410274,
+      "skippedTPose": true,
+      "trim": [
+        3,
+        8.5
+      ],
+      "rootTravel": [
+        0.04779999999999998,
+        0.04580000000000006,
+        0.011199999999999988
+      ],
+      "pelvisRange": [
+        0.9292999999999999,
+        1.0314
+      ],
+      "sha256": "743dd4e8f497df33f8ce84182ab34710fe864fabb5e7ba21f3e220f7d11affcb",
+      "source": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/013/13_14.bvh"
+    }
+  ]
+}

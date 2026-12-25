@@ -1,0 +1,12 @@
+{
+  "rig": "rigged-stickman.glb",
+  "rigDescription": "Original capsule stickman mesh attached to the CC0 Quaternius universal skeleton distributed by KinemIQ",
+  "source": "https://github.com/Kinemiq/free-game-animations/releases/tag/v1.0",
+  "license": "CC0-1.0",
+  "motionAuthors": ["Quaternius", "KinemIQ"],
+  "downloadSha256": "64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc",
+  "clips": 35,
+  "storyboardMotionNames": 17,
+  "bones": 66,
+  "rebuild": "python tools/install_motions.py"
+}
